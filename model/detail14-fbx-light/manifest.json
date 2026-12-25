@@ -1,0 +1,3724 @@
+{
+ "districts": {
+  "X07_Y-5": {
+   "objects": 2,
+   "verts": 1140,
+   "polys": 822,
+   "est_bytes": 122832,
+   "categories": [
+    "Props_X07_Y-5.001",
+    "Roads_X07_Y-5.001"
+   ]
+  },
+  "X00_Y-4": {
+   "objects": 1,
+   "verts": 540,
+   "polys": 355,
+   "est_bytes": 50680,
+   "categories": [
+    "Station_X00_Y-4.001"
+   ]
+  },
+  "X07_Y-4": {
+   "objects": 2,
+   "verts": 1391,
+   "polys": 1151,
+   "est_bytes": 157820,
+   "categories": [
+    "Props_X07_Y-4.001",
+    "Roads_X07_Y-4.001"
+   ]
+  },
+  "X-2_Y-3": {
+   "objects": 3,
+   "verts": 748,
+   "polys": 777,
+   "est_bytes": 99024,
+   "categories": [
+    "Ground_X-2_Y-3.001",
+    "Props_X-2_Y-3.001",
+    "Roads_X-2_Y-3.001"
+   ]
+  },
+  "X-1_Y-3": {
+   "objects": 5,
+   "verts": 52898,
+   "polys": 52944,
+   "est_bytes": 6607800,
+   "categories": [
+    "Fields_X-1_Y-3.001",
+    "Ground_X-1_Y-3.001",
+    "Props_X-1_Y-3.001",
+    "Roads_X-1_Y-3.002",
+    "Station_X-1_Y-3.001"
+   ]
+  },
+  "X00_Y-3": {
+   "objects": 5,
+   "verts": 52117,
+   "polys": 61028,
+   "est_bytes": 7328684,
+   "categories": [
+    "Fields_X00_Y-3.001",
+    "Ground_X00_Y-3.001",
+    "Props_X00_Y-3.001",
+    "Roads_X00_Y-3.001",
+    "Station_X00_Y-3.001"
+   ]
+  },
+  "X01_Y-3": {
+   "objects": 4,
+   "verts": 3562,
+   "polys": 3834,
+   "est_bytes": 478392,
+   "categories": [
+    "Fields_X01_Y-3.001",
+    "Ground_X01_Y-3.001",
+    "Props_X01_Y-3.001",
+    "Roads_X01_Y-3.001"
+   ]
+  },
+  "X02_Y-3": {
+   "objects": 3,
+   "verts": 4073,
+   "polys": 2679,
+   "est_bytes": 415692,
+   "categories": [
+    "Ground_X02_Y-3.001",
+    "Props_X02_Y-3.001",
+    "Roads_X02_Y-3.002"
+   ]
+  },
+  "X03_Y-3": {
+   "objects": 3,
+   "verts": 5008,
+   "polys": 4399,
+   "est_bytes": 591904,
+   "categories": [
+    "Ground_X03_Y-3.001",
+    "Props_X03_Y-3.001",
+    "Roads_X03_Y-3.001"
+   ]
+  },
+  "X04_Y-3": {
+   "objects": 4,
+   "verts": 3300,
+   "polys": 3053,
+   "est_bytes": 409280,
+   "categories": [
+    "Fields_X04_Y-3.001",
+    "Ground_X04_Y-3.001",
+    "Props_X04_Y-3.001",
+    "Roads_X04_Y-3.001"
+   ]
+  },
+  "X05_Y-3": {
+   "objects": 3,
+   "verts": 6222,
+   "polys": 4423,
+   "est_bytes": 654256,
+   "categories": [
+    "Ground_X05_Y-3.001",
+    "Props_X05_Y-3.001",
+    "Roads_X05_Y-3.002"
+   ]
+  },
+  "X06_Y-3": {
+   "objects": 3,
+   "verts": 7280,
+   "polys": 6560,
+   "est_bytes": 869216,
+   "categories": [
+    "Ground_X06_Y-3.001",
+    "Props_X06_Y-3.001",
+    "Roads_X06_Y-3.002"
+   ]
+  },
+  "X07_Y-3": {
+   "objects": 4,
+   "verts": 7561,
+   "polys": 7103,
+   "est_bytes": 934964,
+   "categories": [
+    "Fields_X07_Y-3.001",
+    "Ground_X07_Y-3.001",
+    "Props_X07_Y-3.001",
+    "Roads_X07_Y-3.002"
+   ]
+  },
+  "X08_Y-3": {
+   "objects": 3,
+   "verts": 4636,
+   "polys": 4515,
+   "est_bytes": 591312,
+   "categories": [
+    "Ground_X08_Y-3.001",
+    "Props_X08_Y-3.001",
+    "Roads_X08_Y-3.002"
+   ]
+  },
+  "X09_Y-3": {
+   "objects": 3,
+   "verts": 7115,
+   "polys": 6827,
+   "est_bytes": 897116,
+   "categories": [
+    "Ground_X09_Y-3.001",
+    "Props_X09_Y-3.001",
+    "Roads_X09_Y-3.001"
+   ]
+  },
+  "X-2_Y-2": {
+   "objects": 4,
+   "verts": 22606,
+   "polys": 15380,
+   "est_bytes": 2175440,
+   "categories": [
+    "Ground_X-2_Y-2.001",
+    "Props_X-2_Y-2.001",
+    "Roads_X-2_Y-2.001",
+    "Station_X-2_Y-2.001"
+   ]
+  },
+  "X-1_Y-2": {
+   "objects": 5,
+   "verts": 105134,
+   "polys": 124079,
+   "est_bytes": 14787152,
+   "categories": [
+    "Fields_X-1_Y-2.001",
+    "Ground_X-1_Y-2.001",
+    "Props_X-1_Y-2.001",
+    "Roads_X-1_Y-2.002",
+    "Station_X-1_Y-2.001"
+   ]
+  },
+  "X00_Y-2": {
+   "objects": 4,
+   "verts": 64668,
+   "polys": 78487,
+   "est_bytes": 9335728,
+   "categories": [
+    "Fields_X00_Y-2.001",
+    "Ground_X00_Y-2.001",
+    "Props_X00_Y-2.001",
+    "Roads_X00_Y-2.002"
+   ]
+  },
+  "X01_Y-2": {
+   "objects": 4,
+   "verts": 9844,
+   "polys": 7056,
+   "est_bytes": 1049712,
+   "categories": [
+    "Fields_X01_Y-2.001",
+    "Ground_X01_Y-2.001",
+    "Props_X01_Y-2.001",
+    "Roads_X01_Y-2.001"
+   ]
+  },
+  "X02_Y-2": {
+   "objects": 4,
+   "verts": 7628,
+   "polys": 6048,
+   "est_bytes": 854208,
+   "categories": [
+    "Fields_X02_Y-2.001",
+    "Ground_X02_Y-2.001",
+    "Props_X02_Y-2.001",
+    "Roads_X02_Y-2.002"
+   ]
+  },
+  "X03_Y-2": {
+   "objects": 5,
+   "verts": 9892,
+   "polys": 8906,
+   "est_bytes": 1182584,
+   "categories": [
+    "Fields_X03_Y-2.001",
+    "Ground_X03_Y-2.001",
+    "Props_X03_Y-2.001",
+    "Roads_X03_Y-2.002",
+    "Water_X03_Y-2.001"
+   ]
+  },
+  "X04_Y-2": {
+   "objects": 4,
+   "verts": 9057,
+   "polys": 8096,
+   "est_bytes": 1081460,
+   "categories": [
+    "Fields_X04_Y-2.001",
+    "Ground_X04_Y-2.001",
+    "Props_X04_Y-2.001",
+    "Roads_X04_Y-2.002"
+   ]
+  },
+  "X05_Y-2": {
+   "objects": 4,
+   "verts": 12454,
+   "polys": 10762,
+   "est_bytes": 1460776,
+   "categories": [
+    "Fields_X05_Y-2.001",
+    "Ground_X05_Y-2.001",
+    "Props_X05_Y-2.001",
+    "Roads_X05_Y-2.002"
+   ]
+  },
+  "X06_Y-2": {
+   "objects": 3,
+   "verts": 16142,
+   "polys": 14667,
+   "est_bytes": 1947000,
+   "categories": [
+    "Ground_X06_Y-2.001",
+    "Props_X06_Y-2.001",
+    "Roads_X06_Y-2.002"
+   ]
+  },
+  "X07_Y-2": {
+   "objects": 4,
+   "verts": 9137,
+   "polys": 9166,
+   "est_bytes": 1167748,
+   "categories": [
+    "Fields_X07_Y-2.001",
+    "Ground_X07_Y-2.001",
+    "Props_X07_Y-2.001",
+    "Roads_X07_Y-2.002"
+   ]
+  },
+  "X08_Y-2": {
+   "objects": 3,
+   "verts": 7748,
+   "polys": 7258,
+   "est_bytes": 956584,
+   "categories": [
+    "Ground_X08_Y-2.001",
+    "Props_X08_Y-2.001",
+    "Roads_X08_Y-2.002"
+   ]
+  },
+  "X09_Y-2": {
+   "objects": 3,
+   "verts": 10669,
+   "polys": 10587,
+   "est_bytes": 1387884,
+   "categories": [
+    "Ground_X09_Y-2.001",
+    "Props_X09_Y-2.001",
+    "Roads_X09_Y-2.002"
+   ]
+  },
+  "X10_Y-2": {
+   "objects": 1,
+   "verts": 1339,
+   "polys": 1649,
+   "est_bytes": 194252,
+   "categories": [
+    "Props_X10_Y-2.001"
+   ]
+  },
+  "X-2_Y-1": {
+   "objects": 5,
+   "verts": 5644,
+   "polys": 4024,
+   "est_bytes": 570496,
+   "categories": [
+    "Fields_X-2_Y-1.001",
+    "Ground_X-2_Y-1.001",
+    "Props_X-2_Y-1.001",
+    "Roads_X-2_Y-1.001",
+    "Station_X-2_Y-1.001"
+   ]
+  },
+  "X-1_Y-1": {
+   "objects": 4,
+   "verts": 58379,
+   "polys": 69715,
+   "est_bytes": 8374156,
+   "categories": [
+    "Fields_X-1_Y-1.001",
+    "Ground_X-1_Y-1.001",
+    "Props_X-1_Y-1.001",
+    "Roads_X-1_Y-1.002"
+   ]
+  },
+  "X00_Y-1": {
+   "objects": 5,
+   "verts": 14400,
+   "polys": 13228,
+   "est_bytes": 1766080,
+   "categories": [
+    "Fields_X00_Y-1.001",
+    "Ground_X00_Y-1.001",
+    "Props_X00_Y-1.001",
+    "Roads_X00_Y-1.002",
+    "Towers_X00_Y-1.001"
+   ]
+  },
+  "X01_Y-1": {
+   "objects": 4,
+   "verts": 19666,
+   "polys": 14105,
+   "est_bytes": 2097176,
+   "categories": [
+    "Fields_X01_Y-1.001",
+    "Ground_X01_Y-1.001",
+    "Props_X01_Y-1.001",
+    "Roads_X01_Y-1.002"
+   ]
+  },
+  "X02_Y-1": {
+   "objects": 6,
+   "verts": 16715,
+   "polys": 13501,
+   "est_bytes": 1902580,
+   "categories": [
+    "Fields_X02_Y-1.001",
+    "Ground_X02_Y-1.001",
+    "Props_X02_Y-1.001",
+    "Roads_X02_Y-1.002",
+    "Towers_X02_Y-1.001",
+    "Water_X02_Y-1.001"
+   ]
+  },
+  "X03_Y-1": {
+   "objects": 5,
+   "verts": 8082,
+   "polys": 6775,
+   "est_bytes": 941344,
+   "categories": [
+    "Fields_X03_Y-1.001",
+    "Ground_X03_Y-1.001",
+    "Props_X03_Y-1.001",
+    "Roads_X03_Y-1.002",
+    "Water_X03_Y-1.001"
+   ]
+  },
+  "X04_Y-1": {
+   "objects": 4,
+   "verts": 11642,
+   "polys": 11092,
+   "est_bytes": 1452064,
+   "categories": [
+    "Ground_X04_Y-1.001",
+    "Props_X04_Y-1.001",
+    "Roads_X04_Y-1.002",
+    "Water_X04_Y-1.001"
+   ]
+  },
+  "X05_Y-1": {
+   "objects": 4,
+   "verts": 16472,
+   "polys": 15096,
+   "est_bytes": 2015880,
+   "categories": [
+    "Ground_X05_Y-1.001",
+    "Props_X05_Y-1.001",
+    "Roads_X05_Y-1.002",
+    "Towers_X05_Y-1.001"
+   ]
+  },
+  "X06_Y-1": {
+   "objects": 4,
+   "verts": 18313,
+   "polys": 15329,
+   "est_bytes": 2107628,
+   "categories": [
+    "Ground_X06_Y-1.001",
+    "Props_X06_Y-1.001",
+    "Roads_X06_Y-1.002",
+    "Towers_X06_Y-1.001"
+   ]
+  },
+  "X07_Y-1": {
+   "objects": 5,
+   "verts": 13214,
+   "polys": 11835,
+   "est_bytes": 1596288,
+   "categories": [
+    "Ground_X07_Y-1.001",
+    "Props_X07_Y-1.001",
+    "Roads_X07_Y-1.002",
+    "Towers_X07_Y-1.001",
+    "Water_X07_Y-1.001"
+   ]
+  },
+  "X08_Y-1": {
+   "objects": 3,
+   "verts": 7392,
+   "polys": 8359,
+   "est_bytes": 1016896,
+   "categories": [
+    "Ground_X08_Y-1.001",
+    "Props_X08_Y-1.001",
+    "Roads_X08_Y-1.002"
+   ]
+  },
+  "X09_Y-1": {
+   "objects": 3,
+   "verts": 8004,
+   "polys": 9771,
+   "est_bytes": 1167960,
+   "categories": [
+    "Ground_X09_Y-1.001",
+    "Props_X09_Y-1.001",
+    "Roads_X09_Y-1.002"
+   ]
+  },
+  "X10_Y-1": {
+   "objects": 1,
+   "verts": 422,
+   "polys": 498,
+   "est_bytes": 59928,
+   "categories": [
+    "Props_X10_Y-1.001"
+   ]
+  },
+  "X11_Y-1": {
+   "objects": 1,
+   "verts": 331,
+   "polys": 340,
+   "est_bytes": 44476,
+   "categories": [
+    "Props_X11_Y-1.001"
+   ]
+  },
+  "X-2_Y00": {
+   "objects": 4,
+   "verts": 4350,
+   "polys": 3802,
+   "est_bytes": 511816,
+   "categories": [
+    "Ground_X-2_Y00.001",
+    "Props_X-2_Y00.001",
+    "Roads_X-2_Y00.002",
+    "Station_X-2_Y00.001"
+   ]
+  },
+  "X-1_Y00": {
+   "objects": 5,
+   "verts": 64968,
+   "polys": 75038,
+   "est_bytes": 9096680,
+   "categories": [
+    "Fields_X-1_Y00.001",
+    "Ground_X-1_Y00.001",
+    "Props_X-1_Y00.001",
+    "Roads_X-1_Y00.002",
+    "Station_X-1_Y00.001"
+   ]
+  },
+  "X00_Y00": {
+   "objects": 8,
+   "verts": 39756,
+   "polys": 29754,
+   "est_bytes": 4257072,
+   "categories": [
+    "Fields_X00_Y00.001",
+    "Ground_X00_Y00.001",
+    "Parks_X00_Y00.001",
+    "Props_X00_Y00.001",
+    "Roads_X00_Y00.002",
+    "Station_X00_Y00.001",
+    "Towers_X00_Y00.001",
+    "Water_X00_Y00.001"
+   ]
+  },
+  "X01_Y00": {
+   "objects": 8,
+   "verts": 40797,
+   "polys": 27169,
+   "est_bytes": 4144372,
+   "categories": [
+    "Bridges_X01_Y00.001",
+    "Fields_X01_Y00.001",
+    "Ground_X01_Y00.001",
+    "Parks_X01_Y00.001",
+    "Props_X01_Y00.001",
+    "Roads_X01_Y00.002",
+    "Station_X01_Y00.001",
+    "Towers_X01_Y00.001"
+   ]
+  },
+  "X02_Y00": {
+   "objects": 11,
+   "verts": 50318,
+   "polys": 32409,
+   "est_bytes": 5089752,
+   "categories": [
+    "Bridges_X02_Y00.001",
+    "Buildings_X02_Y00.005",
+    "Commercial_X02_Y00.001",
+    "Fields_X02_Y00.001",
+    "Ground_X02_Y00.001",
+    "IndustryLeisure_X02_Y00.001",
+    "Parks_X02_Y00.001",
+    "Props_X02_Y00.001",
+    "Roads_X02_Y00.002",
+    "Station_X02_Y00.001",
+    "Towers_X02_Y00.001"
+   ]
+  },
+  "X03_Y00": {
+   "objects": 8,
+   "verts": 53682,
+   "polys": 31854,
+   "est_bytes": 5218920,
+   "categories": [
+    "Bridges_X03_Y00.001",
+    "Buildings_X03_Y00.005",
+    "Commercial_X03_Y00.001",
+    "Fields_X03_Y00.001",
+    "Ground_X03_Y00.001",
+    "Parks_X03_Y00.001",
+    "Props_X03_Y00.001",
+    "Roads_X03_Y00.002"
+   ]
+  },
+  "X04_Y00": {
+   "objects": 8,
+   "verts": 14585,
+   "polys": 12447,
+   "est_bytes": 1752084,
+   "categories": [
+    "Bridges_X04_Y00.001",
+    "Fields_X04_Y00.001",
+    "Ground_X04_Y00.001",
+    "Props_X04_Y00.001",
+    "Riverbanks_X04_Y00.001",
+    "Roads_X04_Y00.001",
+    "Towers_X04_Y00.001",
+    "Water_X04_Y00.001"
+   ]
+  },
+  "X05_Y00": {
+   "objects": 7,
+   "verts": 31350,
+   "polys": 24753,
+   "est_bytes": 3521784,
+   "categories": [
+    "Bridges_X05_Y00.001",
+    "Ground_X05_Y00.001",
+    "IndustryLeisure_X05_Y00.001",
+    "Parks_X05_Y00.001",
+    "Props_X05_Y00.001",
+    "Roads_X05_Y00.002",
+    "Towers_X05_Y00.001"
+   ]
+  },
+  "X06_Y00": {
+   "objects": 7,
+   "verts": 27886,
+   "polys": 19221,
+   "est_bytes": 2937360,
+   "categories": [
+    "Bridges_X06_Y00.001",
+    "Ground_X06_Y00.001",
+    "Parks_X06_Y00.001",
+    "Props_X06_Y00.001",
+    "Roads_X06_Y00.002",
+    "Towers_X06_Y00.001",
+    "Water_X06_Y00.001"
+   ]
+  },
+  "X07_Y00": {
+   "objects": 7,
+   "verts": 30303,
+   "polys": 21415,
+   "est_bytes": 3204532,
+   "categories": [
+    "Ground_X07_Y00.001",
+    "Parks_X07_Y00.001",
+    "Props_X07_Y00.001",
+    "Riverbanks_X07_Y00.001",
+    "Roads_X07_Y00.002",
+    "Towers_X07_Y00.001",
+    "Water_X07_Y00.001"
+   ]
+  },
+  "X08_Y00": {
+   "objects": 5,
+   "verts": 6319,
+   "polys": 6272,
+   "est_bytes": 811916,
+   "categories": [
+    "Ground_X08_Y00.001",
+    "Props_X08_Y00.001",
+    "Roads_X08_Y00.002",
+    "Towers_X08_Y00.001",
+    "Water_X08_Y00.001"
+   ]
+  },
+  "X09_Y00": {
+   "objects": 4,
+   "verts": 5368,
+   "polys": 5718,
+   "est_bytes": 715896,
+   "categories": [
+    "Ground_X09_Y00.001",
+    "Props_X09_Y00.001",
+    "Roads_X09_Y00.002",
+    "Water_X09_Y00.001"
+   ]
+  },
+  "X10_Y00": {
+   "objects": 1,
+   "verts": 187,
+   "polys": 231,
+   "est_bytes": 27084,
+   "categories": [
+    "Props_X10_Y00.001"
+   ]
+  },
+  "X-3_Y01": {
+   "objects": 2,
+   "verts": 1862,
+   "polys": 823,
+   "est_bytes": 162424,
+   "categories": [
+    "Props_X-3_Y01.001",
+    "Roads_X-3_Y01.002"
+   ]
+  },
+  "X-2_Y01": {
+   "objects": 3,
+   "verts": 1752,
+   "polys": 1240,
+   "est_bytes": 187528,
+   "categories": [
+    "Ground_X-2_Y01.001",
+    "Props_X-2_Y01.001",
+    "Roads_X-2_Y01.001"
+   ]
+  },
+  "X-1_Y01": {
+   "objects": 4,
+   "verts": 19408,
+   "polys": 20136,
+   "est_bytes": 2561496,
+   "categories": [
+    "Fields_X-1_Y01.001",
+    "Ground_X-1_Y01.001",
+    "Props_X-1_Y01.001",
+    "Roads_X-1_Y01.002"
+   ]
+  },
+  "X00_Y01": {
+   "objects": 8,
+   "verts": 134684,
+   "polys": 155774,
+   "est_bytes": 18796808,
+   "categories": [
+    "Bridges_X00_Y01.001",
+    "Fields_X00_Y01.001",
+    "Ground_X00_Y01.001",
+    "Parks_X00_Y01.001",
+    "Props_X00_Y01.001",
+    "Roads_X00_Y01.002",
+    "Towers_X00_Y01.001",
+    "Water_X00_Y01.001"
+   ]
+  },
+  "X01_Y01": {
+   "objects": 9,
+   "verts": 59596,
+   "polys": 33932,
+   "est_bytes": 5671376,
+   "categories": [
+    "Bridges_X01_Y01.002",
+    "Buildings_X01_Y01.005",
+    "Commercial_X01_Y01.001",
+    "Ground_X01_Y01.001",
+    "Parks_X01_Y01.001",
+    "Props_X01_Y01.001",
+    "Roads_X01_Y01.002",
+    "Towers_X01_Y01.001",
+    "Water_X01_Y01.001"
+   ]
+  },
+  "X02_Y01": {
+   "objects": 15,
+   "verts": 264861,
+   "polys": 166224,
+   "est_bytes": 27336492,
+   "categories": [
+    "Bridges_X02_Y01.001",
+    "Buildings_X02_Y01.006",
+    "Commercial_X02_Y01.001",
+    "Fields_X02_Y01.001",
+    "Greenery_X02_Y01.001",
+    "Ground_X02_Y01.001",
+    "IndustryLeisure_X02_Y01.001",
+    "Parks_X02_Y01.001",
+    "Props_X02_Y01.001",
+    "RealShops_X02_Y01.001",
+    "Roads_X02_Y01.002",
+    "Schools_X02_Y01.001",
+    "ShrinesTemples_X02_Y01.001",
+    "Station_X02_Y01.001",
+    "Water_X02_Y01.001"
+   ]
+  },
+  "X03_Y01": {
+   "objects": 13,
+   "verts": 275728,
+   "polys": 183071,
+   "est_bytes": 29284880,
+   "categories": [
+    "Bridges_X03_Y01.001",
+    "Buildings_X03_Y01.006",
+    "Commercial_X03_Y01.001",
+    "Fields_X03_Y01.001",
+    "Greenery_X03_Y01.001",
+    "Ground_X03_Y01.001",
+    "Parks_X03_Y01.001",
+    "Props_X03_Y01.001",
+    "RealShops_X03_Y01.001",
+    "Roads_X03_Y01.002",
+    "Schools_X03_Y01.001",
+    "Station_X03_Y01.002",
+    "Towers_X03_Y01.001"
+   ]
+  },
+  "X04_Y01": {
+   "objects": 11,
+   "verts": 32833,
+   "polys": 23415,
+   "est_bytes": 3550236,
+   "categories": [
+    "Bridges_X04_Y01.001",
+    "Buildings_X04_Y01.004",
+    "Greenery_X04_Y01.001",
+    "Ground_X04_Y01.001",
+    "IndustryLeisure_X04_Y01.001",
+    "Parks_X04_Y01.001",
+    "Props_X04_Y01.001",
+    "Riverbanks_X04_Y01.001",
+    "Roads_X04_Y01.002",
+    "Towers_X04_Y01.001",
+    "Water_X04_Y01.001"
+   ]
+  },
+  "X05_Y01": {
+   "objects": 10,
+   "verts": 40450,
+   "polys": 26828,
+   "est_bytes": 4131392,
+   "categories": [
+    "Bridges_X05_Y01.002",
+    "Commercial_X05_Y01.001",
+    "Fields_X05_Y01.001",
+    "Greenery_X05_Y01.001",
+    "Ground_X05_Y01.001",
+    "Parks_X05_Y01.001",
+    "Props_X05_Y01.001",
+    "Riverbanks_X05_Y01.001",
+    "Roads_X05_Y01.002",
+    "Water_X05_Y01.001"
+   ]
+  },
+  "X06_Y01": {
+   "objects": 9,
+   "verts": 58696,
+   "polys": 41519,
+   "est_bytes": 6603800,
+   "categories": [
+    "Bridges_X06_Y01.002",
+    "Buildings_X06_Y01.006",
+    "Ground_X06_Y01.001",
+    "Props_X06_Y01.001",
+    "Riverbanks_X06_Y01.001",
+    "Roads_X06_Y01.002",
+    "ShrinesTemples_X06_Y01.001",
+    "Towers_X06_Y01.001",
+    "Water_X06_Y01.001"
+   ]
+  },
+  "X07_Y01": {
+   "objects": 8,
+   "verts": 51467,
+   "polys": 37766,
+   "est_bytes": 5884364,
+   "categories": [
+    "Bridges_X07_Y01.002",
+    "Buildings_X07_Y01.004",
+    "Ground_X07_Y01.001",
+    "Parks_X07_Y01.001",
+    "Props_X07_Y01.001",
+    "Riverbanks_X07_Y01.001",
+    "Roads_X07_Y01.002",
+    "Water_X07_Y01.001"
+   ]
+  },
+  "X08_Y01": {
+   "objects": 6,
+   "verts": 11543,
+   "polys": 9362,
+   "est_bytes": 1305860,
+   "categories": [
+    "Bridges_X08_Y01.001",
+    "Fields_X08_Y01.001",
+    "Ground_X08_Y01.001",
+    "Props_X08_Y01.001",
+    "Roads_X08_Y01.002",
+    "Towers_X08_Y01.001"
+   ]
+  },
+  "X09_Y01": {
+   "objects": 4,
+   "verts": 5802,
+   "polys": 4486,
+   "est_bytes": 638008,
+   "categories": [
+    "Ground_X09_Y01.001",
+    "Props_X09_Y01.001",
+    "Roads_X09_Y01.002",
+    "Towers_X09_Y01.001"
+   ]
+  },
+  "X10_Y01": {
+   "objects": 1,
+   "verts": 179,
+   "polys": 230,
+   "est_bytes": 26684,
+   "categories": [
+    "Props_X10_Y01.001"
+   ]
+  },
+  "X-3_Y02": {
+   "objects": 2,
+   "verts": 350,
+   "polys": 164,
+   "est_bytes": 32072,
+   "categories": [
+    "Props_X-3_Y02.001",
+    "Roads_X-3_Y02.002"
+   ]
+  },
+  "X-2_Y02": {
+   "objects": 3,
+   "verts": 4045,
+   "polys": 2784,
+   "est_bytes": 425124,
+   "categories": [
+    "Ground_X-2_Y02.001",
+    "Props_X-2_Y02.001",
+    "Roads_X-2_Y02.002"
+   ]
+  },
+  "X-1_Y02": {
+   "objects": 4,
+   "verts": 46460,
+   "polys": 53945,
+   "est_bytes": 6536576,
+   "categories": [
+    "Fields_X-1_Y02.001",
+    "Ground_X-1_Y02.001",
+    "Props_X-1_Y02.001",
+    "Roads_X-1_Y02.002"
+   ]
+  },
+  "X00_Y02": {
+   "objects": 6,
+   "verts": 56498,
+   "polys": 64239,
+   "est_bytes": 7830768,
+   "categories": [
+    "Bridges_X00_Y02.001",
+    "Fields_X00_Y02.001",
+    "Ground_X00_Y02.001",
+    "Props_X00_Y02.001",
+    "Roads_X00_Y02.002",
+    "Towers_X00_Y02.001"
+   ]
+  },
+  "X01_Y02": {
+   "objects": 6,
+   "verts": 24058,
+   "polys": 6909,
+   "est_bytes": 1662552,
+   "categories": [
+    "Bridges_X01_Y02.001",
+    "Ground_X01_Y02.001",
+    "Parks_X01_Y02.001",
+    "Props_X01_Y02.001",
+    "Roads_X01_Y02.001",
+    "Towers_X01_Y02.001"
+   ]
+  },
+  "X02_Y02": {
+   "objects": 9,
+   "verts": 55072,
+   "polys": 35887,
+   "est_bytes": 5844736,
+   "categories": [
+    "Bridges_X02_Y02.001",
+    "Buildings_X02_Y02.006",
+    "Ground_X02_Y02.001",
+    "Parks_X02_Y02.001",
+    "Props_X02_Y02.001",
+    "RealShops_X02_Y02.001",
+    "Roads_X02_Y02.002",
+    "Towers_X02_Y02.001",
+    "Water_X02_Y02.001"
+   ]
+  },
+  "X03_Y02": {
+   "objects": 12,
+   "verts": 280004,
+   "polys": 176890,
+   "est_bytes": 29217808,
+   "categories": [
+    "Bridges_X03_Y02.002",
+    "Buildings_X03_Y02.006",
+    "Fields_X03_Y02.001",
+    "Greenery_X03_Y02.001",
+    "Ground_X03_Y02.001",
+    "Parks_X03_Y02.001",
+    "Props_X03_Y02.001",
+    "RealShops_X03_Y02.001",
+    "Roads_X03_Y02.002",
+    "Schools_X03_Y02.001",
+    "Station_X03_Y02.001",
+    "Towers_X03_Y02.001"
+   ]
+  },
+  "X04_Y02": {
+   "objects": 11,
+   "verts": 184422,
+   "polys": 117966,
+   "est_bytes": 19158768,
+   "categories": [
+    "Bridges_X04_Y02.001",
+    "Buildings_X04_Y02.006",
+    "Fields_X04_Y02.001",
+    "Greenery_X04_Y02.001",
+    "Ground_X04_Y02.001",
+    "Parks_X04_Y02.001",
+    "Props_X04_Y02.001",
+    "RealShops_X04_Y02.001",
+    "Roads_X04_Y02.002",
+    "Station_X04_Y02.002",
+    "Water_X04_Y02.001"
+   ]
+  },
+  "X05_Y02": {
+   "objects": 11,
+   "verts": 76048,
+   "polys": 51905,
+   "est_bytes": 8280824,
+   "categories": [
+    "Bridges_X05_Y02.003",
+    "Buildings_X05_Y02.005",
+    "Greenery_X05_Y02.001",
+    "Ground_X05_Y02.001",
+    "Parks_X05_Y02.001",
+    "Props_X05_Y02.001",
+    "RealShops_X05_Y02.001",
+    "Riverbanks_X05_Y02.001",
+    "Roads_X05_Y02.002",
+    "Schools_X05_Y02.001",
+    "Water_X05_Y02.001"
+   ]
+  },
+  "X06_Y02": {
+   "objects": 14,
+   "verts": 223248,
+   "polys": 134287,
+   "est_bytes": 22684696,
+   "categories": [
+    "Bridges_X06_Y02.002",
+    "Buildings_X06_Y02.006",
+    "Commercial_X06_Y02.001",
+    "Fields_X06_Y02.001",
+    "Greenery_X06_Y02.001",
+    "Ground_X06_Y02.001",
+    "Parks_X06_Y02.001",
+    "Props_X06_Y02.001",
+    "RealShops_X06_Y02.001",
+    "Riverbanks_X06_Y02.001",
+    "Roads_X06_Y02.002",
+    "Schools_X06_Y02.001",
+    "Towers_X06_Y02.001",
+    "Water_X06_Y02.001"
+   ]
+  },
+  "X07_Y02": {
+   "objects": 6,
+   "verts": 65264,
+   "polys": 41218,
+   "est_bytes": 6594592,
+   "categories": [
+    "Bridges_X07_Y02.001",
+    "Buildings_X07_Y02.004",
+    "Ground_X07_Y02.001",
+    "Parks_X07_Y02.001",
+    "Props_X07_Y02.001",
+    "Roads_X07_Y02.002"
+   ]
+  },
+  "X08_Y02": {
+   "objects": 5,
+   "verts": 16940,
+   "polys": 16298,
+   "est_bytes": 2123744,
+   "categories": [
+    "Bridges_X08_Y02.001",
+    "Ground_X08_Y02.001",
+    "Props_X08_Y02.001",
+    "Roads_X08_Y02.002",
+    "Water_X08_Y02.001"
+   ]
+  },
+  "X09_Y02": {
+   "objects": 4,
+   "verts": 9932,
+   "polys": 8754,
+   "est_bytes": 1199520,
+   "categories": [
+    "Ground_X09_Y02.001",
+    "Props_X09_Y02.001",
+    "Roads_X09_Y02.002",
+    "Towers_X09_Y02.001"
+   ]
+  },
+  "X-2_Y03": {
+   "objects": 4,
+   "verts": 2083,
+   "polys": 1486,
+   "est_bytes": 224020,
+   "categories": [
+    "Ground_X-2_Y03.001",
+    "Props_X-2_Y03.001",
+    "Roads_X-2_Y03.002",
+    "Station_X-2_Y03.001"
+   ]
+  },
+  "X-1_Y03": {
+   "objects": 4,
+   "verts": 67531,
+   "polys": 81165,
+   "est_bytes": 9716820,
+   "categories": [
+    "Fields_X-1_Y03.001",
+    "Ground_X-1_Y03.001",
+    "Props_X-1_Y03.001",
+    "Roads_X-1_Y03.002"
+   ]
+  },
+  "X00_Y03": {
+   "objects": 9,
+   "verts": 82513,
+   "polys": 50473,
+   "est_bytes": 8074540,
+   "categories": [
+    "Bridges_X00_Y03.001",
+    "Buildings_X00_Y03.005",
+    "Commercial_X00_Y03.001",
+    "Fields_X00_Y03.001",
+    "Ground_X00_Y03.001",
+    "Parks_X00_Y03.001",
+    "Props_X00_Y03.001",
+    "Roads_X00_Y03.002",
+    "ShrinesTemples_X00_Y03.001"
+   ]
+  },
+  "X01_Y03": {
+   "objects": 13,
+   "verts": 118278,
+   "polys": 72188,
+   "est_bytes": 12128504,
+   "categories": [
+    "Bridges_X01_Y03.003",
+    "Buildings_X01_Y03.006",
+    "Commercial_X01_Y03.001",
+    "Fields_X01_Y03.001",
+    "Greenery_X01_Y03.001",
+    "Ground_X01_Y03.001",
+    "Parks_X01_Y03.001",
+    "Props_X01_Y03.001",
+    "RealShops_X01_Y03.001",
+    "Roads_X01_Y03.002",
+    "Schools_X01_Y03.001",
+    "Towers_X01_Y03.001",
+    "Water_X01_Y03.001"
+   ]
+  },
+  "X02_Y03": {
+   "objects": 13,
+   "verts": 177315,
+   "polys": 112210,
+   "est_bytes": 18642100,
+   "categories": [
+    "Bridges_X02_Y03.001",
+    "Buildings_X02_Y03.007",
+    "Fields_X02_Y03.001",
+    "Greenery_X02_Y03.001",
+    "Ground_X02_Y03.001",
+    "Parks_X02_Y03.001",
+    "Props_X02_Y03.001",
+    "RealShops_X02_Y03.001",
+    "Roads_X02_Y03.002",
+    "Schools_X02_Y03.001",
+    "ShrinesTemples_X02_Y03.001",
+    "Towers_X02_Y03.001",
+    "Water_X02_Y03.001"
+   ]
+  },
+  "X03_Y03": {
+   "objects": 15,
+   "verts": 203523,
+   "polys": 137944,
+   "est_bytes": 22378420,
+   "categories": [
+    "Bridges_X03_Y03.002",
+    "Buildings_X03_Y03.006",
+    "Commercial_X03_Y03.001",
+    "Fields_X03_Y03.001",
+    "Greenery_X03_Y03.001",
+    "Ground_X03_Y03.001",
+    "IndustryLeisure_X03_Y03.001",
+    "Parks_X03_Y03.001",
+    "Props_X03_Y03.001",
+    "RealShops_X03_Y03.001",
+    "Roads_X03_Y03.002",
+    "Schools_X03_Y03.001",
+    "ShrinesTemples_X03_Y03.001",
+    "Towers_X03_Y03.001",
+    "Water_X03_Y03.001"
+   ]
+  },
+  "X04_Y03": {
+   "objects": 15,
+   "verts": 235774,
+   "polys": 139315,
+   "est_bytes": 23937448,
+   "categories": [
+    "Bridges_X04_Y03.002",
+    "Buildings_X04_Y03.007",
+    "Commercial_X04_Y03.001",
+    "Fields_X04_Y03.001",
+    "Greenery_X04_Y03.001",
+    "Ground_X04_Y03.001",
+    "Parks_X04_Y03.001",
+    "Props_X04_Y03.001",
+    "RealShops_X04_Y03.001",
+    "Roads_X04_Y03.003",
+    "Schools_X04_Y03.001",
+    "ShrinesTemples_X04_Y03.001",
+    "Station_X04_Y03.001",
+    "Towers_X04_Y03.001",
+    "Water_X04_Y03.001"
+   ]
+  },
+  "X05_Y03": {
+   "objects": 16,
+   "verts": 252962,
+   "polys": 151988,
+   "est_bytes": 25704080,
+   "categories": [
+    "Bridges_X05_Y03.003",
+    "Buildings_X05_Y03.007",
+    "Fields_X05_Y03.001",
+    "Greenery_X05_Y03.001",
+    "Ground_X05_Y03.001",
+    "IndustryLeisure_X05_Y03.001",
+    "Parks_X05_Y03.001",
+    "Props_X05_Y03.001",
+    "RealShops_X05_Y03.001",
+    "Riverbanks_X05_Y03.001",
+    "Roads_X05_Y03.002",
+    "Schools_X05_Y03.001",
+    "ShrinesTemples_X05_Y03.001",
+    "Station_X05_Y03.001",
+    "Towers_X05_Y03.001",
+    "Water_X05_Y03.001"
+   ]
+  },
+  "X06_Y03": {
+   "objects": 13,
+   "verts": 293011,
+   "polys": 201188,
+   "est_bytes": 31615868,
+   "categories": [
+    "Bridges_X06_Y03.003",
+    "Buildings_X06_Y03.007",
+    "Commercial_X06_Y03.001",
+    "Greenery_X06_Y03.001",
+    "Ground_X06_Y03.001",
+    "Parks_X06_Y03.001",
+    "Props_X06_Y03.001",
+    "RealShops_X06_Y03.001",
+    "Roads_X06_Y03.002",
+    "Station_X06_Y03.002",
+    "Towers_X06_Y03.001",
+    "Underground_X06_Y03.001",
+    "Water_X06_Y03.001"
+   ]
+  },
+  "X07_Y03": {
+   "objects": 9,
+   "verts": 92276,
+   "polys": 39711,
+   "est_bytes": 7298952,
+   "categories": [
+    "Bridges_X07_Y03.002",
+    "Buildings_X07_Y03.004",
+    "Commercial_X07_Y03.001",
+    "Ground_X07_Y03.001",
+    "Parks_X07_Y03.001",
+    "Props_X07_Y03.001",
+    "Roads_X07_Y03.002",
+    "Station_X07_Y03.001",
+    "Towers_X07_Y03.001"
+   ]
+  },
+  "X08_Y03": {
+   "objects": 10,
+   "verts": 32852,
+   "polys": 27518,
+   "est_bytes": 3849800,
+   "categories": [
+    "Bridges_X08_Y03.002",
+    "Commercial_X08_Y03.001",
+    "Fields_X08_Y03.001",
+    "Ground_X08_Y03.001",
+    "IndustryLeisure_X08_Y03.001",
+    "Props_X08_Y03.001",
+    "Roads_X08_Y03.002",
+    "Station_X08_Y03.001",
+    "Towers_X08_Y03.001",
+    "Water_X08_Y03.001"
+   ]
+  },
+  "X09_Y03": {
+   "objects": 5,
+   "verts": 12492,
+   "polys": 11832,
+   "est_bytes": 1536504,
+   "categories": [
+    "Ground_X09_Y03.001",
+    "Props_X09_Y03.001",
+    "Roads_X09_Y03.002",
+    "Station_X09_Y03.001",
+    "Towers_X09_Y03.001"
+   ]
+  },
+  "X10_Y03": {
+   "objects": 1,
+   "verts": 545,
+   "polys": 691,
+   "est_bytes": 80452,
+   "categories": [
+    "Props_X10_Y03.001"
+   ]
+  },
+  "X-2_Y04": {
+   "objects": 3,
+   "verts": 4183,
+   "polys": 3194,
+   "est_bytes": 471788,
+   "categories": [
+    "Ground_X-2_Y04.001",
+    "Props_X-2_Y04.001",
+    "Roads_X-2_Y04.001"
+   ]
+  },
+  "X-1_Y04": {
+   "objects": 6,
+   "verts": 26876,
+   "polys": 25716,
+   "est_bytes": 3391224,
+   "categories": [
+    "Ground_X-1_Y04.001",
+    "IndustryLeisure_X-1_Y04.001",
+    "Props_X-1_Y04.001",
+    "Roads_X-1_Y04.002",
+    "Towers_X-1_Y04.001",
+    "Water_X-1_Y04.001"
+   ]
+  },
+  "X00_Y04": {
+   "objects": 10,
+   "verts": 118624,
+   "polys": 96792,
+   "est_bytes": 13638336,
+   "categories": [
+    "Bridges_X00_Y04.001",
+    "Buildings_X00_Y04.005",
+    "Fields_X00_Y04.001",
+    "Ground_X00_Y04.001",
+    "Parks_X00_Y04.001",
+    "Props_X00_Y04.001",
+    "RealShops_X00_Y04.001",
+    "Roads_X00_Y04.002",
+    "Station_X00_Y04.001",
+    "Towers_X00_Y04.001"
+   ]
+  },
+  "X01_Y04": {
+   "objects": 16,
+   "verts": 249646,
+   "polys": 167906,
+   "est_bytes": 26605664,
+   "categories": [
+    "Bridges_X01_Y04.002",
+    "Buildings_X01_Y04.007",
+    "Commercial_X01_Y04.001",
+    "Fields_X01_Y04.001",
+    "Greenery_X01_Y04.001",
+    "Ground_X01_Y04.001",
+    "IndustryLeisure_X01_Y04.001",
+    "Parks_X01_Y04.001",
+    "Props_X01_Y04.001",
+    "RealShops_X01_Y04.001",
+    "Roads_X01_Y04.003",
+    "Schools_X01_Y04.001",
+    "ShrinesTemples_X01_Y04.001",
+    "Station_X01_Y04.002",
+    "Towers_X01_Y04.001",
+    "Water_X01_Y04.001"
+   ]
+  },
+  "X02_Y04": {
+   "objects": 12,
+   "verts": 220942,
+   "polys": 129753,
+   "est_bytes": 22122144,
+   "categories": [
+    "Bridges_X02_Y04.001",
+    "Buildings_X02_Y04.007",
+    "Fields_X02_Y04.001",
+    "Greenery_X02_Y04.001",
+    "Ground_X02_Y04.001",
+    "IndustryLeisure_X02_Y04.001",
+    "Parks_X02_Y04.001",
+    "Props_X02_Y04.001",
+    "RealShops_X02_Y04.001",
+    "Roads_X02_Y04.002",
+    "Station_X02_Y04.001",
+    "Towers_X02_Y04.001"
+   ]
+  },
+  "X03_Y04": {
+   "objects": 14,
+   "verts": 243947,
+   "polys": 140180,
+   "est_bytes": 23764892,
+   "categories": [
+    "Bridges_X03_Y04.001",
+    "Buildings_X03_Y04.007",
+    "Commercial_X03_Y04.001",
+    "Fields_X03_Y04.001",
+    "Greenery_X03_Y04.001",
+    "Ground_X03_Y04.001",
+    "Parks_X03_Y04.001",
+    "Props_X03_Y04.001",
+    "RealShops_X03_Y04.001",
+    "Roads_X03_Y04.003",
+    "Schools_X03_Y04.001",
+    "ShrinesTemples_X03_Y04.001",
+    "Station_X03_Y04.001",
+    "Water_X03_Y04.001"
+   ]
+  },
+  "X04_Y04": {
+   "objects": 14,
+   "verts": 292915,
+   "polys": 181333,
+   "est_bytes": 29980204,
+   "categories": [
+    "Bridges_X04_Y04.002",
+    "Buildings_X04_Y04.007",
+    "Commercial_X04_Y04.001",
+    "Forest_X04_Y04.001",
+    "Greenery_X04_Y04.001",
+    "Ground_X04_Y04.001",
+    "IndustryLeisure_X04_Y04.001",
+    "Parks_X04_Y04.001",
+    "Props_X04_Y04.001",
+    "RealShops_X04_Y04.001",
+    "Riverbanks_X04_Y04.001",
+    "Roads_X04_Y04.003",
+    "Schools_X04_Y04.001",
+    "Station_X04_Y04.002"
+   ]
+  },
+  "X05_Y04": {
+   "objects": 16,
+   "verts": 258674,
+   "polys": 164902,
+   "est_bytes": 26814976,
+   "categories": [
+    "Bridges_X05_Y04.003",
+    "Buildings_X05_Y04.008",
+    "Commercial_X05_Y04.001",
+    "Greenery_X05_Y04.001",
+    "Ground_X05_Y04.001",
+    "IndustryLeisure_X05_Y04.001",
+    "Parks_X05_Y04.001",
+    "Props_X05_Y04.001",
+    "RealShops_X05_Y04.001",
+    "Riverbanks_X05_Y04.001",
+    "Roads_X05_Y04.003",
+    "Schools_X05_Y04.001",
+    "ShrinesTemples_X05_Y04.001",
+    "Station_X05_Y04.002",
+    "Towers_X05_Y04.001",
+    "Water_X05_Y04.001"
+   ]
+  },
+  "X06_Y04": {
+   "objects": 11,
+   "verts": 137671,
+   "polys": 87163,
+   "est_bytes": 14422228,
+   "categories": [
+    "Bridges_X06_Y04.003",
+    "Buildings_X06_Y04.008",
+    "Greenery_X06_Y04.001",
+    "Ground_X06_Y04.001",
+    "IndustryLeisure_X06_Y04.001",
+    "Parks_X06_Y04.001",
+    "Props_X06_Y04.001",
+    "RealShops_X06_Y04.001",
+    "Roads_X06_Y04.003",
+    "Schools_X06_Y04.001",
+    "Towers_X06_Y04.001"
+   ]
+  },
+  "X07_Y04": {
+   "objects": 8,
+   "verts": 149320,
+   "polys": 101156,
+   "est_bytes": 16338752,
+   "categories": [
+    "Bridges_X07_Y04.001",
+    "Buildings_X07_Y04.006",
+    "Ground_X07_Y04.001",
+    "Parks_X07_Y04.001",
+    "Props_X07_Y04.001",
+    "Roads_X07_Y04.002",
+    "Towers_X07_Y04.001",
+    "Water_X07_Y04.001"
+   ]
+  },
+  "X08_Y04": {
+   "objects": 8,
+   "verts": 85283,
+   "polys": 38018,
+   "est_bytes": 6944900,
+   "categories": [
+    "Bridges_X08_Y04.002",
+    "Fields_X08_Y04.001",
+    "Ground_X08_Y04.001",
+    "Parks_X08_Y04.001",
+    "Props_X08_Y04.001",
+    "Roads_X08_Y04.002",
+    "Towers_X08_Y04.001",
+    "Water_X08_Y04.001"
+   ]
+  },
+  "X09_Y04": {
+   "objects": 5,
+   "verts": 16467,
+   "polys": 14175,
+   "est_bytes": 1922100,
+   "categories": [
+    "Bridges_X09_Y04.001",
+    "Ground_X09_Y04.001",
+    "Props_X09_Y04.001",
+    "Roads_X09_Y04.002",
+    "Station_X09_Y04.001"
+   ]
+  },
+  "X10_Y04": {
+   "objects": 2,
+   "verts": 898,
+   "polys": 998,
+   "est_bytes": 124520,
+   "categories": [
+    "Props_X10_Y04.001",
+    "Roads_X10_Y04.002"
+   ]
+  },
+  "X-2_Y05": {
+   "objects": 3,
+   "verts": 2209,
+   "polys": 2207,
+   "est_bytes": 283892,
+   "categories": [
+    "Ground_X-2_Y05.001",
+    "Props_X-2_Y05.001",
+    "Roads_X-2_Y05.002"
+   ]
+  },
+  "X-1_Y05": {
+   "objects": 5,
+   "verts": 20209,
+   "polys": 20339,
+   "est_bytes": 2627132,
+   "categories": [
+    "Fields_X-1_Y05.001",
+    "Ground_X-1_Y05.001",
+    "Props_X-1_Y05.001",
+    "Roads_X-1_Y05.002",
+    "Water_X-1_Y05.001"
+   ]
+  },
+  "X00_Y05": {
+   "objects": 12,
+   "verts": 80139,
+   "polys": 32048,
+   "est_bytes": 6071612,
+   "categories": [
+    "Bridges_X00_Y05.002",
+    "Buildings_X00_Y05.004",
+    "Fields_X00_Y05.001",
+    "Greenery_X00_Y05.001",
+    "Ground_X00_Y05.001",
+    "Parks_X00_Y05.001",
+    "Props_X00_Y05.001",
+    "RealShops_X00_Y05.001",
+    "Riverbanks_X00_Y05.001",
+    "Roads_X00_Y05.002",
+    "Schools_X00_Y05.001",
+    "Water_X00_Y05.001"
+   ]
+  },
+  "X01_Y05": {
+   "objects": 10,
+   "verts": 172835,
+   "polys": 107856,
+   "est_bytes": 17667372,
+   "categories": [
+    "Bridges_X01_Y05.002",
+    "Buildings_X01_Y05.006",
+    "Fields_X01_Y05.001",
+    "Greenery_X01_Y05.001",
+    "Ground_X01_Y05.001",
+    "Parks_X01_Y05.001",
+    "Props_X01_Y05.001",
+    "RealShops_X01_Y05.001",
+    "Roads_X01_Y05.002",
+    "Schools_X01_Y05.001"
+   ]
+  },
+  "X02_Y05": {
+   "objects": 10,
+   "verts": 101337,
+   "polys": 61991,
+   "est_bytes": 10122212,
+   "categories": [
+    "Bridges_X02_Y05.002",
+    "Buildings_X02_Y05.006",
+    "Fields_X02_Y05.001",
+    "Ground_X02_Y05.001",
+    "IndustryLeisure_X02_Y05.001",
+    "Parks_X02_Y05.001",
+    "Props_X02_Y05.001",
+    "Roads_X02_Y05.002",
+    "Station_X02_Y05.001",
+    "Water_X02_Y05.001"
+   ]
+  },
+  "X03_Y05": {
+   "objects": 11,
+   "verts": 50252,
+   "polys": 34311,
+   "est_bytes": 5503224,
+   "categories": [
+    "Bridges_X03_Y05.001",
+    "Buildings_X03_Y05.006",
+    "Fields_X03_Y05.001",
+    "Greenery_X03_Y05.001",
+    "Ground_X03_Y05.001",
+    "IndustryLeisure_X03_Y05.001",
+    "Parks_X03_Y05.001",
+    "Props_X03_Y05.001",
+    "RealShops_X03_Y05.001",
+    "Roads_X03_Y05.002",
+    "Water_X03_Y05.001"
+   ]
+  },
+  "X04_Y05": {
+   "objects": 12,
+   "verts": 172335,
+   "polys": 101467,
+   "est_bytes": 17209180,
+   "categories": [
+    "Bridges_X04_Y05.001",
+    "Buildings_X04_Y05.006",
+    "Fields_X04_Y05.001",
+    "Greenery_X04_Y05.001",
+    "Ground_X04_Y05.001",
+    "Parks_X04_Y05.001",
+    "Props_X04_Y05.001",
+    "RealShops_X04_Y05.001",
+    "Roads_X04_Y05.003",
+    "Schools_X04_Y05.001",
+    "ShrinesTemples_X04_Y05.001",
+    "Water_X04_Y05.001"
+   ]
+  },
+  "X05_Y05": {
+   "objects": 16,
+   "verts": 74741,
+   "polys": 45943,
+   "est_bytes": 7649476,
+   "categories": [
+    "Bridges_X05_Y05.002",
+    "Buildings_X05_Y05.006",
+    "Commercial_X05_Y05.001",
+    "Fields_X05_Y05.001",
+    "Greenery_X05_Y05.001",
+    "Ground_X05_Y05.001",
+    "IndustryLeisure_X05_Y05.001",
+    "Parks",
+    "Props_X05_Y05.001",
+    "RealShops_X05_Y05.001",
+    "Riverbanks_X05_Y05.001",
+    "Roads_X05_Y05.003",
+    "Schools_X05_Y05.001",
+    "ShrinesTemples_X05_Y05.001",
+    "Towers_X05_Y05.001",
+    "Water_X05_Y05.001"
+   ]
+  },
+  "X06_Y05": {
+   "objects": 11,
+   "verts": 89130,
+   "polys": 55166,
+   "est_bytes": 9024272,
+   "categories": [
+    "Bridges_X06_Y05.002",
+    "Buildings_X06_Y05.007",
+    "Fields_X06_Y05.001",
+    "Greenery_X06_Y05.001",
+    "Ground_X06_Y05.001",
+    "Parks_X06_Y05.001",
+    "Props_X06_Y05.001",
+    "RealShops_X06_Y05.001",
+    "Roads_X06_Y05.003",
+    "Schools_X06_Y05.001",
+    "Towers_X06_Y05.001"
+   ]
+  },
+  "X07_Y05": {
+   "objects": 10,
+   "verts": 87634,
+   "polys": 40256,
+   "est_bytes": 7477472,
+   "categories": [
+    "Bridges_X07_Y05.002",
+    "Buildings_X07_Y05.005",
+    "Fields_X07_Y05.001",
+    "Ground_X07_Y05.001",
+    "Parks_X07_Y05.001",
+    "Props_X07_Y05.001",
+    "Riverbanks_X07_Y05.001",
+    "Roads_X07_Y05.002",
+    "Towers_X07_Y05.001",
+    "Water_X07_Y05.001"
+   ]
+  },
+  "X08_Y05": {
+   "objects": 9,
+   "verts": 59402,
+   "polys": 30603,
+   "est_bytes": 5205024,
+   "categories": [
+    "Bridges_X08_Y05.002",
+    "Fields_X08_Y05.001",
+    "Greenery_X08_Y05.001",
+    "Ground_X08_Y05.001",
+    "Parks_X08_Y05.001",
+    "Props_X08_Y05.001",
+    "Roads_X08_Y05.002",
+    "Towers_X08_Y05.001",
+    "Water_X08_Y05.001"
+   ]
+  },
+  "X09_Y05": {
+   "objects": 5,
+   "verts": 7869,
+   "polys": 8381,
+   "est_bytes": 1039796,
+   "categories": [
+    "Ground_X09_Y05.001",
+    "Props_X09_Y05.001",
+    "Roads_X09_Y05.001",
+    "Towers_X09_Y05.001",
+    "Water_X09_Y05.001"
+   ]
+  },
+  "X10_Y05": {
+   "objects": 1,
+   "verts": 78,
+   "polys": 23,
+   "est_bytes": 5384,
+   "categories": [
+    "Roads_X10_Y05.001"
+   ]
+  },
+  "X-2_Y06": {
+   "objects": 3,
+   "verts": 2212,
+   "polys": 2405,
+   "est_bytes": 300824,
+   "categories": [
+    "Ground_X-2_Y06.001",
+    "Props_X-2_Y06.001",
+    "Roads_X-2_Y06.002"
+   ]
+  },
+  "X-1_Y06": {
+   "objects": 4,
+   "verts": 12046,
+   "polys": 11287,
+   "est_bytes": 1479112,
+   "categories": [
+    "Fields_X-1_Y06.001",
+    "Ground_X-1_Y06.001",
+    "Props_X-1_Y06.001",
+    "Roads_X-1_Y06.002"
+   ]
+  },
+  "X00_Y06": {
+   "objects": 11,
+   "verts": 57212,
+   "polys": 30647,
+   "est_bytes": 5185880,
+   "categories": [
+    "Bridges_X00_Y06.002",
+    "Buildings_X00_Y06.006",
+    "Fields_X00_Y06.001",
+    "Greenery_X00_Y06.001",
+    "Ground_X00_Y06.001",
+    "Parks_X00_Y06.001",
+    "Props_X00_Y06.001",
+    "Riverbanks_X00_Y06.001",
+    "Roads_X00_Y06.002",
+    "Schools_X00_Y06.001",
+    "Water_X00_Y06.001"
+   ]
+  },
+  "X01_Y06": {
+   "objects": 14,
+   "verts": 91539,
+   "polys": 59151,
+   "est_bytes": 9655644,
+   "categories": [
+    "Bridges_X01_Y06.001",
+    "Buildings_X01_Y06.006",
+    "Fields_X01_Y06.001",
+    "Greenery_X01_Y06.001",
+    "Ground_X01_Y06.001",
+    "IndustryLeisure_X01_Y06.001",
+    "Parks_X01_Y06.001",
+    "Props_X01_Y06.001",
+    "RealShops_X01_Y06.001",
+    "Riverbanks_X01_Y06.001",
+    "Roads_X01_Y06.002",
+    "Schools_X01_Y06.001",
+    "ShrinesTemples_X01_Y06.001",
+    "Water_X01_Y06.001"
+   ]
+  },
+  "X02_Y06": {
+   "objects": 9,
+   "verts": 79129,
+   "polys": 51857,
+   "est_bytes": 8324324,
+   "categories": [
+    "Bridges_X02_Y06.003",
+    "Buildings_X02_Y06.006",
+    "Fields_X02_Y06.001",
+    "Ground_X02_Y06.001",
+    "Props_X02_Y06.001",
+    "RealShops_X02_Y06.001",
+    "Riverbanks_X02_Y06.001",
+    "Roads_X02_Y06.002",
+    "Water_X02_Y06.001"
+   ]
+  },
+  "X03_Y06": {
+   "objects": 9,
+   "verts": 53608,
+   "polys": 32757,
+   "est_bytes": 5525736,
+   "categories": [
+    "Bridges_X03_Y06.002",
+    "Buildings_X03_Y06.006",
+    "Fields_X03_Y06.001",
+    "Ground_X03_Y06.001",
+    "Props_X03_Y06.001",
+    "Riverbanks_X03_Y06.001",
+    "Roads_X03_Y06.002",
+    "Towers_X03_Y06.001",
+    "Water_X03_Y06.001"
+   ]
+  },
+  "X04_Y06": {
+   "objects": 11,
+   "verts": 58034,
+   "polys": 37791,
+   "est_bytes": 6129552,
+   "categories": [
+    "Bridges_X04_Y06.001",
+    "Buildings_X04_Y06.006",
+    "Fields_X04_Y06.001",
+    "Greenery_X04_Y06.001",
+    "Ground_X04_Y06.001",
+    "IndustryLeisure_X04_Y06.001",
+    "Props_X04_Y06.001",
+    "Riverbanks_X04_Y06.001",
+    "Roads_X04_Y06.002",
+    "Towers_X04_Y06.001",
+    "Water_X04_Y06.001"
+   ]
+  },
+  "X05_Y06": {
+   "objects": 13,
+   "verts": 97571,
+   "polys": 49945,
+   "est_bytes": 8855188,
+   "categories": [
+    "Bridges_X05_Y06.002",
+    "Buildings_X05_Y06.006",
+    "Fields_X05_Y06.001",
+    "Greenery_X05_Y06.001",
+    "Ground_X05_Y06.001",
+    "IndustryLeisure_X05_Y06.001",
+    "Parks_X05_Y06.001",
+    "Props_X05_Y06.001",
+    "RealShops_X05_Y06.001",
+    "Riverbanks_X05_Y06.001",
+    "Roads_X05_Y06.002",
+    "Towers_X05_Y06.001",
+    "Water_X05_Y06.001"
+   ]
+  },
+  "X06_Y06": {
+   "objects": 10,
+   "verts": 79655,
+   "polys": 36240,
+   "est_bytes": 6659004,
+   "categories": [
+    "Bridges_X06_Y06.002",
+    "Buildings_X06_Y06.006",
+    "Greenery_X06_Y06.001",
+    "Ground_X06_Y06.001",
+    "IndustryLeisure_X06_Y06.001",
+    "Parks_X06_Y06.001",
+    "Props_X06_Y06.001",
+    "Roads_X06_Y06.002",
+    "Schools_X06_Y06.001",
+    "Towers_X06_Y06.001"
+   ]
+  },
+  "X07_Y06": {
+   "objects": 11,
+   "verts": 53330,
+   "polys": 31281,
+   "est_bytes": 5274024,
+   "categories": [
+    "Bridges_X07_Y06.002",
+    "Buildings_X07_Y06.006",
+    "Fields_X07_Y06.001",
+    "Ground_X07_Y06.001",
+    "IndustryLeisure_X07_Y06.001",
+    "Parks_X07_Y06.001",
+    "Props_X07_Y06.001",
+    "RealShops_X07_Y06.001",
+    "Riverbanks_X07_Y06.001",
+    "Roads_X07_Y06.002",
+    "Water_X07_Y06.001"
+   ]
+  },
+  "X08_Y06": {
+   "objects": 10,
+   "verts": 62891,
+   "polys": 29673,
+   "est_bytes": 5310012,
+   "categories": [
+    "Bridges_X08_Y06.002",
+    "Buildings_X08_Y06.001",
+    "Fields_X08_Y06.001",
+    "Ground_X08_Y06.001",
+    "Parks_X08_Y06.001",
+    "Props_X08_Y06.001",
+    "Riverbanks_X08_Y06.001",
+    "Roads_X08_Y06.002",
+    "Towers_X08_Y06.001",
+    "Water_X08_Y06.001"
+   ]
+  },
+  "X09_Y06": {
+   "objects": 4,
+   "verts": 2047,
+   "polys": 2243,
+   "est_bytes": 276692,
+   "categories": [
+    "Ground_X09_Y06.001",
+    "Props_X09_Y06.001",
+    "Roads_X09_Y06.001",
+    "Water_X09_Y06.001"
+   ]
+  },
+  "X-2_Y07": {
+   "objects": 4,
+   "verts": 2803,
+   "polys": 2011,
+   "est_bytes": 295684,
+   "categories": [
+    "Fields_X-2_Y07.001",
+    "Ground_X-2_Y07.001",
+    "Props_X-2_Y07.001",
+    "Roads_X-2_Y07.002"
+   ]
+  },
+  "X-1_Y07": {
+   "objects": 4,
+   "verts": 10634,
+   "polys": 8744,
+   "est_bytes": 1206512,
+   "categories": [
+    "Fields_X-1_Y07.001",
+    "Ground_X-1_Y07.001",
+    "Props_X-1_Y07.001",
+    "Roads_X-1_Y07.002"
+   ]
+  },
+  "X00_Y07": {
+   "objects": 7,
+   "verts": 15844,
+   "polys": 12139,
+   "est_bytes": 1726576,
+   "categories": [
+    "Bridges_X00_Y07.002",
+    "Fields_X00_Y07.001",
+    "Ground_X00_Y07.001",
+    "Parks_X00_Y07.001",
+    "Props_X00_Y07.001",
+    "Roads_X00_Y07.002",
+    "Water"
+   ]
+  },
+  "X01_Y07": {
+   "objects": 10,
+   "verts": 16749,
+   "polys": 13549,
+   "est_bytes": 1939588,
+   "categories": [
+    "Bridges_X01_Y07.001",
+    "Buildings_X01_Y07.004",
+    "Fields_X01_Y07.001",
+    "Ground_X01_Y07.001",
+    "IndustryLeisure_X01_Y07.001",
+    "Parks_X01_Y07.001",
+    "Props_X01_Y07.001",
+    "Riverbanks_X01_Y07.001",
+    "Roads_X01_Y07.001",
+    "Water_X01_Y07.001"
+   ]
+  },
+  "X02_Y07": {
+   "objects": 15,
+   "verts": 74192,
+   "polys": 47075,
+   "est_bytes": 7701464,
+   "categories": [
+    "Bridges_X02_Y07.002",
+    "Buildings_X02_Y07.005",
+    "Commercial_X02_Y07.001",
+    "Fields_X02_Y07.001",
+    "Greenery_X02_Y07.001",
+    "Ground_X02_Y07.001",
+    "IndustryLeisure_X02_Y07.001",
+    "Parks_X02_Y07.001",
+    "Props_X02_Y07.001",
+    "RealShops_X02_Y07.001",
+    "Riverbanks_X02_Y07.001",
+    "Roads_X02_Y07.002",
+    "Schools_X02_Y07.001",
+    "Towers_X02_Y07.001",
+    "Water_X02_Y07.001"
+   ]
+  },
+  "X03_Y07": {
+   "objects": 14,
+   "verts": 75586,
+   "polys": 39849,
+   "est_bytes": 6897792,
+   "categories": [
+    "Bridges_X03_Y07.002",
+    "Buildings_X03_Y07.006",
+    "Fields_X03_Y07.001",
+    "Greenery_X03_Y07.001",
+    "Ground_X03_Y07.001",
+    "Parks_X03_Y07.001",
+    "Props_X03_Y07.001",
+    "RealShops_X03_Y07.001",
+    "Riverbanks_X03_Y07.001",
+    "Roads_X03_Y07.002",
+    "Schools_X03_Y07.001",
+    "ShrinesTemples_X03_Y07.001",
+    "Towers_X03_Y07.001",
+    "Water_X03_Y07.001"
+   ]
+  },
+  "X04_Y07": {
+   "objects": 12,
+   "verts": 74241,
+   "polys": 34525,
+   "est_bytes": 6330364,
+   "categories": [
+    "Bridges_X04_Y07.003",
+    "Buildings_X04_Y07.007",
+    "Fields_X04_Y07.001",
+    "Greenery_X04_Y07.001",
+    "Ground_X04_Y07.001",
+    "Parks_X04_Y07.001",
+    "Props_X04_Y07.001",
+    "Riverbanks_X04_Y07.001",
+    "Roads_X04_Y07.001",
+    "ShrinesTemples_X04_Y07.001",
+    "Towers_X04_Y07.001",
+    "Water_X04_Y07.001"
+   ]
+  },
+  "X05_Y07": {
+   "objects": 9,
+   "verts": 113714,
+   "polys": 73342,
+   "est_bytes": 12094096,
+   "categories": [
+    "Bridges_X05_Y07.002",
+    "Buildings_X05_Y07.006",
+    "Commercial_X05_Y07.001",
+    "Fields_X05_Y07.001",
+    "Greenery_X05_Y07.001",
+    "Ground_X05_Y07.001",
+    "Props_X05_Y07.001",
+    "RealShops_X05_Y07.001",
+    "Roads_X05_Y07.002"
+   ]
+  },
+  "X06_Y07": {
+   "objects": 12,
+   "verts": 67263,
+   "polys": 27355,
+   "est_bytes": 5184316,
+   "categories": [
+    "Bridges_X06_Y07.001",
+    "Buildings_X06_Y07.006",
+    "Fields_X06_Y07.001",
+    "Greenery_X06_Y07.001",
+    "Ground_X06_Y07.001",
+    "IndustryLeisure_X06_Y07.001",
+    "Parks_X06_Y07.001",
+    "Props_X06_Y07.001",
+    "RealShops_X06_Y07.001",
+    "Roads_X06_Y07.002",
+    "Towers_X06_Y07.001",
+    "Water_X06_Y07.001"
+   ]
+  },
+  "X07_Y07": {
+   "objects": 9,
+   "verts": 34023,
+   "polys": 18609,
+   "est_bytes": 3188124,
+   "categories": [
+    "Bridges_X07_Y07.001",
+    "Buildings_X07_Y07.004",
+    "Fields_X07_Y07.001",
+    "Ground_X07_Y07.001",
+    "IndustryLeisure_X07_Y07.001",
+    "Parks_X07_Y07.001",
+    "Props_X07_Y07.001",
+    "Roads_X07_Y07.001",
+    "Towers_X07_Y07.001"
+   ]
+  },
+  "X08_Y07": {
+   "objects": 9,
+   "verts": 7227,
+   "polys": 4756,
+   "est_bytes": 766540,
+   "categories": [
+    "Bridges_X08_Y07.002",
+    "Buildings_X08_Y07.003",
+    "Fields_X08_Y07.001",
+    "Ground_X08_Y07.001",
+    "Props_X08_Y07.001",
+    "Riverbanks_X08_Y07.001",
+    "Roads_X08_Y07.002",
+    "Towers_X08_Y07.001",
+    "Water_X08_Y07.001"
+   ]
+  },
+  "X09_Y07": {
+   "objects": 5,
+   "verts": 1182,
+   "polys": 1574,
+   "est_bytes": 181688,
+   "categories": [
+    "Fields_X09_Y07.001",
+    "Ground_X09_Y07.001",
+    "Props_X09_Y07.001",
+    "Roads_X09_Y07.001",
+    "Water_X09_Y07.001"
+   ]
+  },
+  "X10_Y07": {
+   "objects": 1,
+   "verts": 366,
+   "polys": 460,
+   "est_bytes": 53656,
+   "categories": [
+    "Props_X10_Y07.001"
+   ]
+  },
+  "X-2_Y08": {
+   "objects": 4,
+   "verts": 1086,
+   "polys": 925,
+   "est_bytes": 126856,
+   "categories": [
+    "Fields_X-2_Y08.001",
+    "Ground_X-2_Y08.001",
+    "Props_X-2_Y08.001",
+    "Roads_X-2_Y08.001"
+   ]
+  },
+  "X-1_Y08": {
+   "objects": 5,
+   "verts": 10875,
+   "polys": 8752,
+   "est_bytes": 1218172,
+   "categories": [
+    "Fields_X-1_Y08.001",
+    "Ground_X-1_Y08.001",
+    "IndustryLeisure_X-1_Y08.001",
+    "Props_X-1_Y08.001",
+    "Roads_X-1_Y08.002"
+   ]
+  },
+  "X00_Y08": {
+   "objects": 10,
+   "verts": 36200,
+   "polys": 26664,
+   "est_bytes": 3914496,
+   "categories": [
+    "Bridges_X00_Y08.002",
+    "Commercial_X00_Y08.001",
+    "Fields_X00_Y08.001",
+    "Greenery_X00_Y08.001",
+    "Ground_X00_Y08.001",
+    "IndustryLeisure_X00_Y08.001",
+    "Parks_X00_Y08.001",
+    "Props_X00_Y08.001",
+    "Roads_X00_Y08.002",
+    "Water_X00_Y08.001"
+   ]
+  },
+  "X01_Y08": {
+   "objects": 10,
+   "verts": 47621,
+   "polys": 16878,
+   "est_bytes": 3386268,
+   "categories": [
+    "Bridges_X01_Y08.001",
+    "Buildings_X01_Y08.001",
+    "Commercial_X01_Y08.001",
+    "Fields_X01_Y08.001",
+    "Ground_X01_Y08.001",
+    "IndustryLeisure_X01_Y08.001",
+    "Parks_X01_Y08.001",
+    "Props_X01_Y08.001",
+    "Roads_X01_Y08.002",
+    "Towers_X01_Y08.001"
+   ]
+  },
+  "X02_Y08": {
+   "objects": 9,
+   "verts": 31661,
+   "polys": 18686,
+   "est_bytes": 3144140,
+   "categories": [
+    "Bridges_X02_Y08.002",
+    "Buildings_X02_Y08.004",
+    "Fields_X02_Y08.001",
+    "Ground_X02_Y08.001",
+    "IndustryLeisure_X02_Y08.001",
+    "Props_X02_Y08.001",
+    "Roads_X02_Y08.002",
+    "Towers_X02_Y08.001",
+    "Water_X02_Y08.001"
+   ]
+  },
+  "X03_Y08": {
+   "objects": 10,
+   "verts": 63684,
+   "polys": 41584,
+   "est_bytes": 6774424,
+   "categories": [
+    "Bridges_X03_Y08.002",
+    "Buildings_X03_Y08.006",
+    "Fields_X03_Y08.001",
+    "Ground_X03_Y08.001",
+    "Props_X03_Y08.001",
+    "RealShops_X03_Y08.001",
+    "Roads_X03_Y08.002",
+    "ShrinesTemples_X03_Y08.001",
+    "Towers_X03_Y08.001",
+    "Water_X03_Y08.001"
+   ]
+  },
+  "X04_Y08": {
+   "objects": 13,
+   "verts": 100313,
+   "polys": 62325,
+   "est_bytes": 10137204,
+   "categories": [
+    "Bridges_X04_Y08.002",
+    "Buildings_X04_Y08.007",
+    "Commercial_X04_Y08.001",
+    "Fields_X04_Y08.001",
+    "Greenery_X04_Y08.001",
+    "Ground_X04_Y08.001",
+    "Props_X04_Y08.001",
+    "RealShops_X04_Y08.001",
+    "Riverbanks_X04_Y08.001",
+    "Roads_X04_Y08.002",
+    "Station_X04_Y08.001",
+    "Towers_X04_Y08.001",
+    "Water_X04_Y08.001"
+   ]
+  },
+  "X05_Y08": {
+   "objects": 12,
+   "verts": 76962,
+   "polys": 35323,
+   "est_bytes": 6628816,
+   "categories": [
+    "Bridges_X05_Y08.001",
+    "Buildings_X05_Y08.007",
+    "Fields_X05_Y08.001",
+    "Greenery_X05_Y08.001",
+    "Ground_X05_Y08.001",
+    "IndustryLeisure_X05_Y08.001",
+    "Parks_X05_Y08.001",
+    "Props_X05_Y08.001",
+    "Riverbanks_X05_Y08.001",
+    "Roads_X05_Y08.002",
+    "Towers_X05_Y08.001",
+    "Water_X05_Y08.001"
+   ]
+  },
+  "X06_Y08": {
+   "objects": 11,
+   "verts": 78212,
+   "polys": 52694,
+   "est_bytes": 8347592,
+   "categories": [
+    "Bridges_X06_Y08.002",
+    "Buildings_X06_Y08.005",
+    "Fields_X06_Y08.001",
+    "Ground_X06_Y08.001",
+    "Parks_X06_Y08.001",
+    "Props_X06_Y08.001",
+    "RealShops_X06_Y08.001",
+    "Roads_X06_Y08.002",
+    "Schools_X06_Y08.001",
+    "Towers_X06_Y08.001",
+    "Water_X06_Y08.001"
+   ]
+  },
+  "X07_Y08": {
+   "objects": 9,
+   "verts": 65306,
+   "polys": 44781,
+   "est_bytes": 7109448,
+   "categories": [
+    "Bridges_X07_Y08.002",
+    "Buildings_X07_Y08.006",
+    "Fields_X07_Y08.001",
+    "Greenery_X07_Y08.001",
+    "Ground_X07_Y08.001",
+    "Props_X07_Y08.001",
+    "Riverbanks_X07_Y08.001",
+    "Roads_X07_Y08.002",
+    "Water_X07_Y08.001"
+   ]
+  },
+  "X08_Y08": {
+   "objects": 9,
+   "verts": 20914,
+   "polys": 15297,
+   "est_bytes": 2292096,
+   "categories": [
+    "Bridges_X08_Y08.002",
+    "Buildings_X08_Y08.003",
+    "Fields_X08_Y08.001",
+    "Greenery_X08_Y08.001",
+    "Ground_X08_Y08.001",
+    "Props_X08_Y08.001",
+    "Riverbanks_X08_Y08.001",
+    "Roads_X08_Y08.001",
+    "Water_X08_Y08.001"
+   ]
+  },
+  "X09_Y08": {
+   "objects": 4,
+   "verts": 4556,
+   "polys": 3897,
+   "est_bytes": 530184,
+   "categories": [
+    "Fields",
+    "Ground_X09_Y08.001",
+    "Props_X09_Y08.001",
+    "Roads_X09_Y08.001"
+   ]
+  },
+  "X10_Y08": {
+   "objects": 2,
+   "verts": 473,
+   "polys": 354,
+   "est_bytes": 51156,
+   "categories": [
+    "Props_X10_Y08.001",
+    "Roads_X10_Y08.001"
+   ]
+  },
+  "X-2_Y09": {
+   "objects": 3,
+   "verts": 268,
+   "polys": 273,
+   "est_bytes": 34512,
+   "categories": [
+    "Ground_X-2_Y09.001",
+    "Props_X-2_Y09.001",
+    "Roads_X-2_Y09.001"
+   ]
+  },
+  "X-1_Y09": {
+   "objects": 6,
+   "verts": 12577,
+   "polys": 10387,
+   "est_bytes": 1503844,
+   "categories": [
+    "Fields_X-1_Y09.001",
+    "Ground_X-1_Y09.001",
+    "Props_X-1_Y09.001",
+    "Roads_X-1_Y09.002",
+    "Towers_X-1_Y09.001",
+    "Water_X-1_Y09.001"
+   ]
+  },
+  "X00_Y09": {
+   "objects": 8,
+   "verts": 40007,
+   "polys": 12840,
+   "est_bytes": 2748204,
+   "categories": [
+    "Commercial_X00_Y09.001",
+    "Fields_X00_Y09.001",
+    "Ground_X00_Y09.001",
+    "Parks_X00_Y09.001",
+    "Props_X00_Y09.001",
+    "Roads_X00_Y09.001",
+    "Towers_X00_Y09.001",
+    "Water_X00_Y09.001"
+   ]
+  },
+  "X01_Y09": {
+   "objects": 9,
+   "verts": 32769,
+   "polys": 19770,
+   "est_bytes": 3217500,
+   "categories": [
+    "Bridges_X01_Y09.002",
+    "Commercial_X01_Y09.001",
+    "Fields_X01_Y09.001",
+    "Ground_X01_Y09.001",
+    "IndustryLeisure_X01_Y09.001",
+    "Parks_X01_Y09.001",
+    "Props_X01_Y09.001",
+    "Roads_X01_Y09.002",
+    "Towers_X01_Y09.001"
+   ]
+  },
+  "X02_Y09": {
+   "objects": 10,
+   "verts": 54082,
+   "polys": 23511,
+   "est_bytes": 4416384,
+   "categories": [
+    "Bridges_X02_Y09.001",
+    "Buildings_X02_Y09.005",
+    "Fields_X02_Y09.001",
+    "Ground_X02_Y09.001",
+    "IndustryLeisure_X02_Y09.001",
+    "Parks_X02_Y09.001",
+    "Props_X02_Y09.001",
+    "Roads_X02_Y09.002",
+    "Towers_X02_Y09.001",
+    "Water_X02_Y09.001"
+   ]
+  },
+  "X03_Y09": {
+   "objects": 10,
+   "verts": 63703,
+   "polys": 34592,
+   "est_bytes": 6140276,
+   "categories": [
+    "Bridges_X03_Y09.002",
+    "Buildings_X03_Y09.006",
+    "Fields_X03_Y09.001",
+    "Ground_X03_Y09.001",
+    "IndustryLeisure_X03_Y09.001",
+    "Parks_X03_Y09.001",
+    "Props_X03_Y09.001",
+    "RealShops_X03_Y09.001",
+    "Roads_X03_Y09.002",
+    "Schools_X03_Y09.001"
+   ]
+  },
+  "X04_Y09": {
+   "objects": 12,
+   "verts": 129390,
+   "polys": 73771,
+   "est_bytes": 12483016,
+   "categories": [
+    "Bridges_X04_Y09.002",
+    "Buildings_X04_Y09.006",
+    "Fields_X04_Y09.001",
+    "Ground_X04_Y09.001",
+    "Parks_X04_Y09.001",
+    "Props_X04_Y09.001",
+    "RealShops_X04_Y09.001",
+    "Roads_X04_Y09.002",
+    "Schools_X04_Y09.001",
+    "ShrinesTemples_X04_Y09.001",
+    "Towers_X04_Y09.001",
+    "Water_X04_Y09.001"
+   ]
+  },
+  "X05_Y09": {
+   "objects": 10,
+   "verts": 66485,
+   "polys": 43298,
+   "est_bytes": 7006292,
+   "categories": [
+    "Bridges_X05_Y09.002",
+    "Buildings_X05_Y09.006",
+    "Fields_X05_Y09.001",
+    "Greenery_X05_Y09.001",
+    "Ground_X05_Y09.001",
+    "Props_X05_Y09.001",
+    "Riverbanks_X05_Y09.001",
+    "Roads_X05_Y09.002",
+    "Towers_X05_Y09.001",
+    "Water_X05_Y09.001"
+   ]
+  },
+  "X06_Y09": {
+   "objects": 9,
+   "verts": 51886,
+   "polys": 36823,
+   "est_bytes": 5689672,
+   "categories": [
+    "Bridges_X06_Y09.003",
+    "Buildings_X06_Y09.006",
+    "Fields_X06_Y09.001",
+    "Greenery_X06_Y09.001",
+    "Ground_X06_Y09.001",
+    "Props_X06_Y09.001",
+    "Riverbanks_X06_Y09.001",
+    "Roads_X06_Y09.002",
+    "Water_X06_Y09.001"
+   ]
+  },
+  "X07_Y09": {
+   "objects": 9,
+   "verts": 13600,
+   "polys": 12460,
+   "est_bytes": 1773040,
+   "categories": [
+    "Bridges_X07_Y09.002",
+    "Buildings_X07_Y09.001",
+    "Fields_X07_Y09.001",
+    "Greenery_X07_Y09.001",
+    "Ground_X07_Y09.001",
+    "Props_X07_Y09.001",
+    "Riverbanks_X07_Y09.001",
+    "Roads_X07_Y09.002",
+    "Water_X07_Y09.001"
+   ]
+  },
+  "X08_Y09": {
+   "objects": 4,
+   "verts": 2321,
+   "polys": 2398,
+   "est_bytes": 303916,
+   "categories": [
+    "Ground_X08_Y09.001",
+    "Props_X08_Y09.001",
+    "Roads_X08_Y09.001",
+    "Water_X08_Y09.001"
+   ]
+  },
+  "X09_Y09": {
+   "objects": 1,
+   "verts": 28,
+   "polys": 12,
+   "est_bytes": 2352,
+   "categories": [
+    "Roads_X09_Y09.001"
+   ]
+  },
+  "X10_Y09": {
+   "objects": 1,
+   "verts": 100,
+   "polys": 65,
+   "est_bytes": 11648,
+   "categories": [
+    "Props_X10_Y09.001"
+   ]
+  },
+  "X-2_Y10": {
+   "objects": 4,
+   "verts": 1709,
+   "polys": 1097,
+   "est_bytes": 166796,
+   "categories": [
+    "Ground_X-2_Y10.001",
+    "Props_X-2_Y10.001",
+    "Roads_X-2_Y10.001",
+    "Station_X-2_Y10.001"
+   ]
+  },
+  "X-1_Y10": {
+   "objects": 5,
+   "verts": 31913,
+   "polys": 23407,
+   "est_bytes": 3391900,
+   "categories": [
+    "Fields_X-1_Y10.001",
+    "Ground_X-1_Y10.001",
+    "Props_X-1_Y10.001",
+    "Roads_X-1_Y10.002",
+    "Station_X-1_Y10.001"
+   ]
+  },
+  "X00_Y10": {
+   "objects": 9,
+   "verts": 65322,
+   "polys": 28234,
+   "est_bytes": 5254696,
+   "categories": [
+    "Fields_X00_Y10.001",
+    "Ground_X00_Y10.001",
+    "IndustryLeisure_X00_Y10.001",
+    "Parks_X00_Y10.001",
+    "Props_X00_Y10.001",
+    "Roads_X00_Y10.002",
+    "Station_X00_Y10.001",
+    "Towers_X00_Y10.001",
+    "Water_X00_Y10.001"
+   ]
+  },
+  "X01_Y10": {
+   "objects": 9,
+   "verts": 75140,
+   "polys": 30422,
+   "est_bytes": 5711192,
+   "categories": [
+    "Commercial_X01_Y10.001",
+    "Fields_X01_Y10.001",
+    "Ground_X01_Y10.001",
+    "IndustryLeisure_X01_Y10.001",
+    "Parks_X01_Y10.001",
+    "Props_X01_Y10.001",
+    "Roads_X01_Y10.002",
+    "Towers_X01_Y10.001",
+    "Water_X01_Y10.001"
+   ]
+  },
+  "X02_Y10": {
+   "objects": 9,
+   "verts": 85672,
+   "polys": 27661,
+   "est_bytes": 5885008,
+   "categories": [
+    "Bridges_X02_Y10.003",
+    "Buildings_X02_Y10.005",
+    "Fields_X02_Y10.001",
+    "Ground_X02_Y10.001",
+    "Parks_X02_Y10.001",
+    "Props_X02_Y10.001",
+    "RealShops_X02_Y10.001",
+    "Roads_X02_Y10.002",
+    "Water_X02_Y10.001"
+   ]
+  },
+  "X03_Y10": {
+   "objects": 9,
+   "verts": 42510,
+   "polys": 28896,
+   "est_bytes": 4606920,
+   "categories": [
+    "Bridges_X03_Y10.002",
+    "Buildings_X03_Y10.006",
+    "Fields_X03_Y10.001",
+    "Ground_X03_Y10.001",
+    "Props_X03_Y10.001",
+    "Riverbanks_X03_Y10.001",
+    "Roads_X03_Y10.001",
+    "Towers_X03_Y10.001",
+    "Water_X03_Y10.001"
+   ]
+  },
+  "X04_Y10": {
+   "objects": 9,
+   "verts": 25401,
+   "polys": 19066,
+   "est_bytes": 2918332,
+   "categories": [
+    "Bridges_X04_Y10.002",
+    "Buildings_X04_Y10.004",
+    "Fields_X04_Y10.001",
+    "Ground_X04_Y10.001",
+    "Props_X04_Y10.001",
+    "Riverbanks_X04_Y10.001",
+    "Roads_X04_Y10.002",
+    "Towers_X04_Y10.001",
+    "Water_X04_Y10.001"
+   ]
+  },
+  "X05_Y10": {
+   "objects": 9,
+   "verts": 52095,
+   "polys": 43747,
+   "est_bytes": 6254188,
+   "categories": [
+    "Bridges_X05_Y10.002",
+    "Buildings_X05_Y10.005",
+    "Fields_X05_Y10.001",
+    "Ground_X05_Y10.001",
+    "Props_X05_Y10.001",
+    "Riverbanks_X05_Y10.001",
+    "Roads_X05_Y10.002",
+    "Towers_X05_Y10.001",
+    "Water_X05_Y10.001"
+   ]
+  },
+  "X06_Y10": {
+   "objects": 6,
+   "verts": 14527,
+   "polys": 10273,
+   "est_bytes": 1567036,
+   "categories": [
+    "Bridges_X06_Y10.002",
+    "Fields_X06_Y10.001",
+    "Ground_X06_Y10.001",
+    "Props_X06_Y10.001",
+    "Roads_X06_Y10.002",
+    "Water_X06_Y10.001"
+   ]
+  },
+  "X07_Y10": {
+   "objects": 6,
+   "verts": 10882,
+   "polys": 10356,
+   "est_bytes": 1392864,
+   "categories": [
+    "Bridges_X07_Y10.002",
+    "Fields_X07_Y10.001",
+    "Ground_X07_Y10.001",
+    "Props_X07_Y10.001",
+    "Roads_X07_Y10.002",
+    "Water_X07_Y10.001"
+   ]
+  },
+  "X08_Y10": {
+   "objects": 4,
+   "verts": 4439,
+   "polys": 3768,
+   "est_bytes": 511116,
+   "categories": [
+    "Ground_X08_Y10.001",
+    "Props_X08_Y10.001",
+    "Roads_X08_Y10.001",
+    "Water_X08_Y10.001"
+   ]
+  },
+  "X09_Y10": {
+   "objects": 3,
+   "verts": 1031,
+   "polys": 1272,
+   "est_bytes": 150348,
+   "categories": [
+    "Ground_X09_Y10.001",
+    "Props_X09_Y10.001",
+    "Roads_X09_Y10.001"
+   ]
+  },
+  "X10_Y10": {
+   "objects": 1,
+   "verts": 183,
+   "polys": 230,
+   "est_bytes": 26828,
+   "categories": [
+    "Props_X10_Y10.001"
+   ]
+  },
+  "X-2_Y11": {
+   "objects": 2,
+   "verts": 68,
+   "polys": 31,
+   "est_bytes": 5920,
+   "categories": [
+    "Ground_X-2_Y11.001",
+    "Roads_X-2_Y11.001"
+   ]
+  },
+  "X-1_Y11": {
+   "objects": 4,
+   "verts": 29254,
+   "polys": 20802,
+   "est_bytes": 3093144,
+   "categories": [
+    "Ground_X-1_Y11.001",
+    "Props_X-1_Y11.001",
+    "Roads_X-1_Y11.002",
+    "Towers_X-1_Y11.001"
+   ]
+  },
+  "X00_Y11": {
+   "objects": 6,
+   "verts": 14761,
+   "polys": 12016,
+   "est_bytes": 1697212,
+   "categories": [
+    "Ground_X00_Y11.001",
+    "Props_X00_Y11.001",
+    "Roads_X00_Y11.002",
+    "Station_X00_Y11.001",
+    "Towers_X00_Y11.001",
+    "Water_X00_Y11.001"
+   ]
+  },
+  "X01_Y11": {
+   "objects": 7,
+   "verts": 35519,
+   "polys": 25449,
+   "est_bytes": 3729180,
+   "categories": [
+    "Fields_X01_Y11.001",
+    "Ground_X01_Y11.001",
+    "Props_X01_Y11.001",
+    "Roads_X01_Y11.002",
+    "Station_X01_Y11.001",
+    "Towers_X01_Y11.001",
+    "Water_X01_Y11.001"
+   ]
+  },
+  "X02_Y11": {
+   "objects": 7,
+   "verts": 17838,
+   "polys": 13117,
+   "est_bytes": 1878928,
+   "categories": [
+    "Fields_X02_Y11.001",
+    "Ground_X02_Y11.001",
+    "Props_X02_Y11.001",
+    "Roads_X02_Y11.002",
+    "Station_X02_Y11.001",
+    "Towers_X02_Y11.001",
+    "Water_X02_Y11.001"
+   ]
+  },
+  "X03_Y11": {
+   "objects": 6,
+   "verts": 13401,
+   "polys": 9538,
+   "est_bytes": 1376620,
+   "categories": [
+    "Fields_X03_Y11.001",
+    "Ground_X03_Y11.001",
+    "Props_X03_Y11.001",
+    "Roads_X03_Y11.002",
+    "Station_X03_Y11.001",
+    "Towers_X03_Y11.001"
+   ]
+  },
+  "X04_Y11": {
+   "objects": 4,
+   "verts": 7605,
+   "polys": 6729,
+   "est_bytes": 889980,
+   "categories": [
+    "Ground_X04_Y11.001",
+    "Props_X04_Y11.001",
+    "Roads_X04_Y11.002",
+    "Station_X04_Y11.001"
+   ]
+  },
+  "X05_Y11": {
+   "objects": 6,
+   "verts": 16007,
+   "polys": 11808,
+   "est_bytes": 1721460,
+   "categories": [
+    "Fields_X05_Y11.001",
+    "Ground_X05_Y11.001",
+    "Props_X05_Y11.001",
+    "Roads_X05_Y11.002",
+    "Towers_X05_Y11.001",
+    "Water_X05_Y11.001"
+   ]
+  },
+  "X06_Y11": {
+   "objects": 4,
+   "verts": 11157,
+   "polys": 8567,
+   "est_bytes": 1232876,
+   "categories": [
+    "Ground_X06_Y11.001",
+    "Props_X06_Y11.001",
+    "Roads_X06_Y11.002",
+    "Towers_X06_Y11.001"
+   ]
+  },
+  "X07_Y11": {
+   "objects": 4,
+   "verts": 5609,
+   "polys": 5855,
+   "est_bytes": 742628,
+   "categories": [
+    "Ground_X07_Y11.001",
+    "Props_X07_Y11.001",
+    "Roads_X07_Y11.002",
+    "Water_X07_Y11.001"
+   ]
+  },
+  "X08_Y11": {
+   "objects": 5,
+   "verts": 8934,
+   "polys": 7093,
+   "est_bytes": 999856,
+   "categories": [
+    "Ground_X08_Y11.001",
+    "Props_X08_Y11.001",
+    "Roads_X08_Y11.002",
+    "Towers_X08_Y11.001",
+    "Water_X08_Y11.001"
+   ]
+  },
+  "X09_Y11": {
+   "objects": 4,
+   "verts": 3250,
+   "polys": 2778,
+   "est_bytes": 384048,
+   "categories": [
+    "Ground_X09_Y11.001",
+    "Props_X09_Y11.001",
+    "Roads_X09_Y11.001",
+    "Towers_X09_Y11.001"
+   ]
+  },
+  "X-2_Y12": {
+   "objects": 1,
+   "verts": 932,
+   "polys": 1052,
+   "est_bytes": 130832,
+   "categories": [
+    "Props_X-2_Y12.001"
+   ]
+  },
+  "X-1_Y12": {
+   "objects": 1,
+   "verts": 7311,
+   "polys": 8869,
+   "est_bytes": 1067548,
+   "categories": [
+    "Props_X-1_Y12.001"
+   ]
+  },
+  "X00_Y12": {
+   "objects": 3,
+   "verts": 7900,
+   "polys": 9408,
+   "est_bytes": 1149936,
+   "categories": [
+    "Ground_X00_Y12.001",
+    "Props_X00_Y12.001",
+    "Roads_X00_Y12.001"
+   ]
+  },
+  "X01_Y12": {
+   "objects": 3,
+   "verts": 7201,
+   "polys": 8454,
+   "est_bytes": 1027596,
+   "categories": [
+    "Ground_X01_Y12.001",
+    "Props_X01_Y12.001",
+    "Roads_X01_Y12.001"
+   ]
+  },
+  "X02_Y12": {
+   "objects": 2,
+   "verts": 1290,
+   "polys": 1644,
+   "est_bytes": 194184,
+   "categories": [
+    "Props_X02_Y12.001",
+    "Roads_X02_Y12.001"
+   ]
+  },
+  "X03_Y12": {
+   "objects": 1,
+   "verts": 2499,
+   "polys": 2962,
+   "est_bytes": 358876,
+   "categories": [
+    "Props_X03_Y12.001"
+   ]
+  },
+  "X04_Y12": {
+   "objects": 3,
+   "verts": 11811,
+   "polys": 13001,
+   "est_bytes": 1606724,
+   "categories": [
+    "Props_X04_Y12.001",
+    "Roads_X04_Y12.001",
+    "Station_X04_Y12.001"
+   ]
+  },
+  "X05_Y12": {
+   "objects": 3,
+   "verts": 19991,
+   "polys": 20255,
+   "est_bytes": 2631692,
+   "categories": [
+    "Ground_X05_Y12.001",
+    "Props_X05_Y12.001",
+    "Roads_X05_Y12.001"
+   ]
+  },
+  "X06_Y12": {
+   "objects": 3,
+   "verts": 12196,
+   "polys": 13155,
+   "est_bytes": 1656552,
+   "categories": [
+    "Ground_X06_Y12.001",
+    "Props_X06_Y12.001",
+    "Roads_X06_Y12.002"
+   ]
+  },
+  "X07_Y12": {
+   "objects": 2,
+   "verts": 11996,
+   "polys": 14850,
+   "est_bytes": 1772160,
+   "categories": [
+    "Props_X07_Y12.001",
+    "Roads_X07_Y12.002"
+   ]
+  },
+  "X08_Y12": {
+   "objects": 2,
+   "verts": 8221,
+   "polys": 9644,
+   "est_bytes": 1171364,
+   "categories": [
+    "Props_X08_Y12.001",
+    "Roads_X08_Y12.001"
+   ]
+  },
+  "X09_Y12": {
+   "objects": 2,
+   "verts": 9620,
+   "polys": 11906,
+   "est_bytes": 1422608,
+   "categories": [
+    "Props_X09_Y12.001",
+    "Roads_X09_Y12.001"
+   ]
+  },
+  "X10_Y12": {
+   "objects": 2,
+   "verts": 4393,
+   "polys": 5571,
+   "est_bytes": 662508,
+   "categories": [
+    "Props_X10_Y12.001",
+    "Roads_X10_Y12.001"
+   ]
+  },
+  "X11_Y12": {
+   "objects": 1,
+   "verts": 655,
+   "polys": 912,
+   "est_bytes": 106188,
+   "categories": [
+    "Props_X11_Y12.001"
+   ]
+  },
+  "X-2_Y13": {
+   "objects": 1,
+   "verts": 518,
+   "polys": 563,
+   "est_bytes": 71432,
+   "categories": [
+    "Props_X-2_Y13.001"
+   ]
+  },
+  "X-1_Y13": {
+   "objects": 1,
+   "verts": 697,
+   "polys": 801,
+   "est_bytes": 98244,
+   "categories": [
+    "Props_X-1_Y13.001"
+   ]
+  },
+  "X00_Y13": {
+   "objects": 1,
+   "verts": 1374,
+   "polys": 1807,
+   "est_bytes": 208552,
+   "categories": [
+    "Props_X00_Y13.001"
+   ]
+  },
+  "X01_Y13": {
+   "objects": 1,
+   "verts": 3138,
+   "polys": 3974,
+   "est_bytes": 466472,
+   "categories": [
+    "Props_X01_Y13.001"
+   ]
+  },
+  "X02_Y13": {
+   "objects": 1,
+   "verts": 1725,
+   "polys": 2424,
+   "est_bytes": 275460,
+   "categories": [
+    "Props_X02_Y13.001"
+   ]
+  },
+  "X03_Y13": {
+   "objects": 1,
+   "verts": 451,
+   "polys": 654,
+   "est_bytes": 73788,
+   "categories": [
+    "Props_X03_Y13.001"
+   ]
+  },
+  "X04_Y13": {
+   "objects": 1,
+   "verts": 2293,
+   "polys": 2863,
+   "est_bytes": 339700,
+   "categories": [
+    "Props_X04_Y13.001"
+   ]
+  },
+  "X05_Y13": {
+   "objects": 3,
+   "verts": 5298,
+   "polys": 5517,
+   "est_bytes": 706200,
+   "categories": [
+    "Ground_X05_Y13.001",
+    "Props_X05_Y13.001",
+    "Roads_X05_Y13.001"
+   ]
+  },
+  "X06_Y13": {
+   "objects": 3,
+   "verts": 3210,
+   "polys": 3624,
+   "est_bytes": 451584,
+   "categories": [
+    "Ground_X06_Y13.001",
+    "Props_X06_Y13.001",
+    "Roads_X06_Y13.001"
+   ]
+  },
+  "X07_Y13": {
+   "objects": 3,
+   "verts": 1632,
+   "polys": 1451,
+   "est_bytes": 202208,
+   "categories": [
+    "Ground_X07_Y13.001",
+    "Props_X07_Y13.001",
+    "Roads_X07_Y13.001"
+   ]
+  },
+  "X08_Y13": {
+   "objects": 3,
+   "verts": 2034,
+   "polys": 2455,
+   "est_bytes": 297928,
+   "categories": [
+    "Ground_X08_Y13.001",
+    "Props_X08_Y13.001",
+    "Roads_X08_Y13.001"
+   ]
+  },
+  "X09_Y13": {
+   "objects": 2,
+   "verts": 849,
+   "polys": 880,
+   "est_bytes": 113188,
+   "categories": [
+    "Props_X09_Y13.001",
+    "Roads_X09_Y13.001"
+   ]
+  },
+  "X00_Y14": {
+   "objects": 1,
+   "verts": 179,
+   "polys": 230,
+   "est_bytes": 26684,
+   "categories": [
+    "Props_X00_Y14.001"
+   ]
+  },
+  "X01_Y14": {
+   "objects": 1,
+   "verts": 187,
+   "polys": 231,
+   "est_bytes": 27084,
+   "categories": [
+    "Props_X01_Y14.001"
+   ]
+  },
+  "X05_Y14": {
+   "objects": 1,
+   "verts": 557,
+   "polys": 692,
+   "est_bytes": 80996,
+   "categories": [
+    "Props_X05_Y14.001"
+   ]
+  },
+  "X06_Y14": {
+   "objects": 1,
+   "verts": 193,
+   "polys": 231,
+   "est_bytes": 27300,
+   "categories": [
+    "Props_X06_Y14.001"
+   ]
+  }
+ },
+ "groups": [
+  {
+   "index": 1,
+   "districts": [
+    "X07_Y-5",
+    "X00_Y-4",
+    "X07_Y-4",
+    "X-2_Y-3",
+    "X-1_Y-3",
+    "X00_Y-3",
+    "X01_Y-3",
+    "X02_Y-3",
+    "X03_Y-3",
+    "X04_Y-3",
+    "X05_Y-3",
+    "X06_Y-3",
+    "X07_Y-3",
+    "X08_Y-3",
+    "X09_Y-3",
+    "X-2_Y-2",
+    "X-1_Y-2",
+    "X00_Y-2",
+    "X01_Y-2",
+    "X02_Y-2",
+    "X03_Y-2",
+    "X04_Y-2",
+    "X05_Y-2",
+    "X06_Y-2",
+    "X07_Y-2",
+    "X08_Y-2",
+    "X09_Y-2",
+    "X10_Y-2",
+    "X-2_Y-1"
+   ],
+   "fbx": "yachiyo-light-area01.fbx",
+   "bytes": 16674508,
+   "collider_fbx": null,
+   "collider_bytes": 0,
+   "objects": 130,
+   "verts": 449553,
+   "polys": 466635
+  },
+  {
+   "index": 2,
+   "districts": [
+    "X-1_Y-1",
+    "X00_Y-1",
+    "X01_Y-1",
+    "X02_Y-1",
+    "X03_Y-1",
+    "X04_Y-1",
+    "X05_Y-1",
+    "X06_Y-1",
+    "X07_Y-1",
+    "X08_Y-1",
+    "X09_Y-1",
+    "X10_Y-1",
+    "X11_Y-1",
+    "X-2_Y00",
+    "X-1_Y00",
+    "X00_Y00",
+    "X01_Y00",
+    "X02_Y00",
+    "X03_Y00",
+    "X04_Y00",
+    "X05_Y00"
+   ],
+   "fbx": "yachiyo-light-area02.fbx",
+   "bytes": 16526940,
+   "collider_fbx": "yachiyo-light-colliders-area02.fbx",
+   "collider_bytes": 67740,
+   "objects": 129,
+   "verts": 492838,
+   "polys": 426870
+  },
+  {
+   "index": 3,
+   "districts": [
+    "X06_Y00",
+    "X07_Y00",
+    "X08_Y00",
+    "X09_Y00",
+    "X10_Y00",
+    "X-3_Y01",
+    "X-2_Y01",
+    "X-1_Y01",
+    "X00_Y01",
+    "X01_Y01"
+   ],
+   "fbx": "yachiyo-light-area03.fbx",
+   "bytes": 9647324,
+   "collider_fbx": "yachiyo-light-colliders-area03.fbx",
+   "collider_bytes": 30380,
+   "objects": 60,
+   "verts": 287365,
+   "polys": 264762
+  },
+  {
+   "index": 4,
+   "districts": [
+    "X02_Y01",
+    "X03_Y01",
+    "X04_Y01"
+   ],
+   "fbx": "yachiyo-light-area04.fbx",
+   "bytes": 17077068,
+   "collider_fbx": "yachiyo-light-colliders-area04.fbx",
+   "collider_bytes": 798476,
+   "objects": 42,
+   "verts": 573422,
+   "polys": 372710
+  },
+  {
+   "index": 5,
+   "districts": [
+    "X05_Y01",
+    "X06_Y01",
+    "X07_Y01",
+    "X08_Y01",
+    "X09_Y01",
+    "X10_Y01",
+    "X-3_Y02",
+    "X-2_Y02",
+    "X-1_Y02",
+    "X00_Y02",
+    "X01_Y02",
+    "X02_Y02"
+   ],
+   "fbx": "yachiyo-light-area05.fbx",
+   "bytes": 11518748,
+   "collider_fbx": "yachiyo-light-colliders-area05.fbx",
+   "collider_bytes": 269276,
+   "objects": 80,
+   "verts": 354620,
+   "polys": 284119
+  },
+  {
+   "index": 6,
+   "districts": [
+    "X03_Y02",
+    "X04_Y02",
+    "X05_Y02"
+   ],
+   "fbx": "yachiyo-light-area06.fbx",
+   "bytes": 15752204,
+   "collider_fbx": "yachiyo-light-colliders-area06.fbx",
+   "collider_bytes": 996140,
+   "objects": 37,
+   "verts": 540474,
+   "polys": 346761
+  },
+  {
+   "index": 7,
+   "districts": [
+    "X06_Y02",
+    "X07_Y02",
+    "X08_Y02",
+    "X09_Y02",
+    "X-2_Y03",
+    "X-1_Y03",
+    "X00_Y03"
+   ],
+   "fbx": "yachiyo-light-area07.fbx",
+   "bytes": 14065068,
+   "collider_fbx": "yachiyo-light-colliders-area07.fbx",
+   "collider_bytes": 470332,
+   "objects": 53,
+   "verts": 467511,
+   "polys": 333681
+  },
+  {
+   "index": 8,
+   "districts": [
+    "X01_Y03",
+    "X02_Y03",
+    "X03_Y03"
+   ],
+   "fbx": "yachiyo-light-area08.fbx",
+   "bytes": 15307740,
+   "collider_fbx": "yachiyo-light-colliders-area08.fbx",
+   "collider_bytes": 1006732,
+   "objects": 44,
+   "verts": 499116,
+   "polys": 322342
+  },
+  {
+   "index": 9,
+   "districts": [
+    "X04_Y03",
+    "X05_Y03"
+   ],
+   "fbx": "yachiyo-light-area09.fbx",
+   "bytes": 13514076,
+   "collider_fbx": "yachiyo-light-colliders-area09.fbx",
+   "collider_bytes": 870796,
+   "objects": 33,
+   "verts": 488736,
+   "polys": 291303
+  },
+  {
+   "index": 10,
+   "districts": [
+    "X06_Y03",
+    "X07_Y03",
+    "X08_Y03",
+    "X09_Y03",
+    "X10_Y03",
+    "X-2_Y04",
+    "X-1_Y04"
+   ],
+   "fbx": "yachiyo-light-area10.fbx",
+   "bytes": 13358588,
+   "collider_fbx": "yachiyo-light-colliders-area10.fbx",
+   "collider_bytes": 395356,
+   "objects": 54,
+   "verts": 462235,
+   "polys": 309850
+  },
+  {
+   "index": 11,
+   "districts": [
+    "X00_Y04",
+    "X01_Y04"
+   ],
+   "fbx": "yachiyo-light-area11.fbx",
+   "bytes": 11242524,
+   "collider_fbx": "yachiyo-light-colliders-area11.fbx",
+   "collider_bytes": 352588,
+   "objects": 28,
+   "verts": 368270,
+   "polys": 264698
+  },
+  {
+   "index": 12,
+   "districts": [
+    "X02_Y04",
+    "X03_Y04"
+   ],
+   "fbx": "yachiyo-light-area12.fbx",
+   "bytes": 12874956,
+   "collider_fbx": "yachiyo-light-colliders-area12.fbx",
+   "collider_bytes": 813036,
+   "objects": 28,
+   "verts": 464889,
+   "polys": 269933
+  },
+  {
+   "index": 13,
+   "districts": [
+    "X04_Y04",
+    "X05_Y04"
+   ],
+   "fbx": "yachiyo-light-area13.fbx",
+   "bytes": 15580748,
+   "collider_fbx": "yachiyo-light-colliders-area13.fbx",
+   "collider_bytes": 490028,
+   "objects": 32,
+   "verts": 551589,
+   "polys": 346235
+  },
+  {
+   "index": 14,
+   "districts": [
+    "X06_Y04",
+    "X07_Y04",
+    "X08_Y04",
+    "X09_Y04",
+    "X10_Y04",
+    "X-2_Y05",
+    "X-1_Y05",
+    "X00_Y05"
+   ],
+   "fbx": "yachiyo-light-area14.fbx",
+   "bytes": 13172988,
+   "collider_fbx": "yachiyo-light-colliders-area14.fbx",
+   "collider_bytes": 550828,
+   "objects": 62,
+   "verts": 492196,
+   "polys": 296104
+  },
+  {
+   "index": 15,
+   "districts": [
+    "X01_Y05",
+    "X02_Y05",
+    "X03_Y05",
+    "X04_Y05",
+    "X05_Y05"
+   ],
+   "fbx": "yachiyo-light-area15.fbx",
+   "bytes": 15836316,
+   "collider_fbx": "yachiyo-light-colliders-area15.fbx",
+   "collider_bytes": 817740,
+   "objects": 64,
+   "verts": 571500,
+   "polys": 351568
+  },
+  {
+   "index": 16,
+   "districts": [
+    "X06_Y05",
+    "X07_Y05",
+    "X08_Y05",
+    "X09_Y05",
+    "X10_Y05",
+    "X-2_Y06",
+    "X-1_Y06",
+    "X00_Y06",
+    "X01_Y06",
+    "X02_Y06",
+    "X03_Y06",
+    "X04_Y06"
+   ],
+   "fbx": "yachiyo-light-area16.fbx",
+   "bytes": 15881084,
+   "collider_fbx": "yachiyo-light-colliders-area16.fbx",
+   "collider_bytes": 604860,
+   "objects": 109,
+   "verts": 597893,
+   "polys": 360324
+  },
+  {
+   "index": 17,
+   "districts": [
+    "X05_Y06",
+    "X06_Y06",
+    "X07_Y06",
+    "X08_Y06",
+    "X09_Y06",
+    "X-2_Y07",
+    "X-1_Y07",
+    "X00_Y07",
+    "X01_Y07",
+    "X02_Y07",
+    "X03_Y07",
+    "X04_Y07"
+   ],
+   "fbx": "yachiyo-light-area17.fbx",
+   "bytes": 13686652,
+   "collider_fbx": "yachiyo-light-colliders-area17.fbx",
+   "collider_bytes": 433868,
+   "objects": 126,
+   "verts": 565543,
+   "polys": 307274
+  },
+  {
+   "index": 18,
+   "districts": [
+    "X05_Y07",
+    "X06_Y07",
+    "X07_Y07",
+    "X08_Y07",
+    "X09_Y07",
+    "X10_Y07",
+    "X-2_Y08",
+    "X-1_Y08",
+    "X00_Y08",
+    "X01_Y08",
+    "X02_Y08",
+    "X03_Y08",
+    "X04_Y08",
+    "X05_Y08"
+   ],
+   "fbx": "yachiyo-light-area18.fbx",
+   "bytes": 15383116,
+   "collider_fbx": "yachiyo-light-colliders-area18.fbx",
+   "collider_bytes": 593724,
+   "objects": 132,
+   "verts": 592177,
+   "polys": 337233
+  },
+  {
+   "index": 19,
+   "districts": [
+    "X06_Y08",
+    "X07_Y08",
+    "X08_Y08",
+    "X09_Y08",
+    "X10_Y08",
+    "X-2_Y09",
+    "X-1_Y09",
+    "X00_Y09",
+    "X01_Y09",
+    "X02_Y09",
+    "X03_Y09",
+    "X04_Y09",
+    "X05_Y09"
+   ],
+   "fbx": "yachiyo-light-area19.fbx",
+   "bytes": 14715820,
+   "collider_fbx": "yachiyo-light-colliders-area19.fbx",
+   "collider_bytes": 534524,
+   "objects": 116,
+   "verts": 568742,
+   "polys": 335465
+  },
+  {
+   "index": 20,
+   "districts": [
+    "X06_Y09",
+    "X07_Y09",
+    "X08_Y09",
+    "X09_Y09",
+    "X10_Y09",
+    "X-2_Y10",
+    "X-1_Y10",
+    "X00_Y10",
+    "X01_Y10",
+    "X02_Y10",
+    "X03_Y10",
+    "X04_Y10",
+    "X05_Y10",
+    "X06_Y10",
+    "X07_Y10",
+    "X08_Y10",
+    "X09_Y10",
+    "X10_Y10",
+    "X-2_Y11",
+    "X-1_Y11",
+    "X00_Y11",
+    "X01_Y11",
+    "X02_Y11",
+    "X03_Y11",
+    "X04_Y11",
+    "X05_Y11"
+   ],
+   "fbx": "yachiyo-light-area20.fbx",
+   "bytes": 15611916,
+   "collider_fbx": "yachiyo-light-colliders-area20.fbx",
+   "collider_bytes": 143628,
+   "objects": 175,
+   "verts": 613212,
+   "polys": 379677
+  },
+  {
+   "index": 21,
+   "districts": [
+    "X06_Y11",
+    "X07_Y11",
+    "X08_Y11",
+    "X09_Y11",
+    "X-2_Y12",
+    "X-1_Y12",
+    "X00_Y12",
+    "X01_Y12",
+    "X02_Y12",
+    "X03_Y12",
+    "X04_Y12",
+    "X05_Y12",
+    "X06_Y12",
+    "X07_Y12",
+    "X08_Y12",
+    "X09_Y12",
+    "X10_Y12",
+    "X11_Y12",
+    "X-2_Y13",
+    "X-1_Y13",
+    "X00_Y13",
+    "X01_Y13",
+    "X02_Y13",
+    "X03_Y13",
+    "X04_Y13",
+    "X05_Y13",
+    "X06_Y13",
+    "X07_Y13",
+    "X08_Y13",
+    "X09_Y13",
+    "X00_Y14",
+    "X01_Y14",
+    "X05_Y14",
+    "X06_Y14"
+   ],
+   "fbx": "yachiyo-light-area21.fbx",
+   "bytes": 7064684,
+   "collider_fbx": null,
+   "collider_bytes": 0,
+   "objects": 105,
+   "verts": 159301,
+   "polys": 174373
+  }
+ ],
+ "display_objects": 1412,
+ "collider_objects": 73,
+ "total_verts": 10161182,
+ "total_polys": 6841917,
+ "outside": {
+  "fbx": "yachiyo-light-outside.fbx",
+  "bytes": 12295436,
+  "objects": 3,
+  "verts": 325184,
+  "polys": 314816
+ }
+}
